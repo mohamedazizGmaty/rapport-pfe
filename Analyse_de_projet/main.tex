@@ -1,0 +1,231 @@
+
+\documentclass[a4paper,12pt]{extarticle}
+
+\usepackage[utf8x]{inputenc}
+\usepackage{amsmath}
+\usepackage{caption}
+\usepackage[english]{babel}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage[colorinlistoftodos]{todonotes}
+\setlength{\parindent}{0.4pt}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+
+\usepackage{hyperref}
+
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
+\begin{document}
+
+\begin{titlepage}
+
+\newcommand{\HRule}{\rule{\linewidth}{0.5mm}} 
+
+\center
+ 
+%----------------------------------------------------------------------------------------
+%	HEADING SECTIONS
+%----------------------------------------------------------------------------------------
+
+\includegraphics[width=0.9\textwidth]{banner.png}\\[1cm]
+\textsc{\Large School of Industrial Management }\\[0.1cm]
+\textsc{\Large Projet informatique}\\[0.5cm] % Major heading such as course name
+ % Minor heading such as course title
+
+
+%----------------------------------------------------------------------------------------
+%	TITLE SECTION
+%----------------------------------------------------------------------------------------
+
+\HRule \\[0.4cm]
+{ \huge \bfseries }\\[0.03cm] % Title of your document
+ 
+    
+\HRule \\[2cm]
+
+\textsc{\Large Analyse de projet}\\[1cm]
+ 
+%----------------------------------------------------------------------------------------
+%	AUTHOR SECTION
+%----------------------------------------------------------------------------------------
+
+\begin{minipage}{0.4\textwidth}
+\begin{flushleft} \large
+\emph{Réalisé par:}\\
+Med Aziz Gmaty% Your name
+\end{flushleft}
+\end{minipage}
+~
+\begin{minipage}{0.4\textwidth}
+\begin{flushright} \large
+\emph{Encadré par:} \\
+M. Hamza Moussi  % Supervisor's Name
+\end{flushright}
+\end{minipage}\\[1cm]
+
+
+{\large   July 2026}\\[1cm]
+
+\vfill % Fill the rest of the page with whitespace
+\end{titlepage}
+\renewcommand{\listfigurename}{Liste des figures}
+
+\tableofcontents
+
+\newpage
+\listoffigures
+\newpage
+\section{ General Project Context }
+\subsection{Introduction  }
+ \raggedright The global travel and tourism industry has lived a profound digital transormation over the past years. Today,traveler's journey begins long before they reach their destination country; it starts with a search on google or a conversation with AI agent.
+\\
+\raggedright However, these travel agencies frequently encounter a lot of difficulties when making the shift to the digital realm.
+Traditional methods of custom web development can be expensive and time-consuming, while generic, off-the-shelf website builders which are common these days, frequently lack the specialized context required to create a custom travel-specific platform to manage offerings, bookings, and customer relations too.
+\\
+\raggedright This growing technical gap creates an urgent demand for rapid, scalable, and intelligent solutions specific to the structural needs of the travel sector. This project aims to respond to this challenge by leveraging modern cloud and artificial intelligence technologies to democratize digital access for travel agencies, streamlining the creation, deployment and management of their digital storefronts.
+
+ 
+\subsection{Presentation of the Host Organization }
+\subsubsection{General Presentation }
+
+
+\raggedright  Tabaani Co is an IT company in Tunisia that specializes in the creation of innovative digital technologies that are intended to revolutionize the tourism and travel industry. Founded in Tunisia, Tabaani Co acts as the center for software engineering excellence, working towards making the intricate system of clouds accessible to the end user. Through its commitment to creating a top-notch technical ecosystem, Tabaani Co offers the needed platform for engineers to develop scalable applications driven by data.
+
+\begin{center}
+    \includegraphics[width=0.2\textwidth]{logo.PNG}
+    \captionof{figure}{Company logo}
+    \label{fig:company_logo}
+\end{center}
+
+\subsubsection{Mission and Vision: }
+
+\raggedright 
+\begin{description}
+    \item[\textbf{Mission:}] At Tabaani Co, we aim to create equal opportunities for all companies that operate in the tourism and travel industry to acquire sophisticated and high-tech digital infrastructure. It is our primary goal to break through the technical obstacles that prevent travel companies from developing a robust and competitive online presence. Our core focus is delivering an efficient experience of managing a travel agency through digital tools that are highly intuitive.
+    
+    \item[\textbf{Vision:}] The organization’s futur vision is to become a leading catalyst for innovation in travel technology. Tabaani Co envisions a digital ecosystem where intelligent, automated software solutions replace manual, time-consuming web development processes. The ultimate goal is to foster a future where every travel agency, regardless of its internal technical expertise, can leverage cutting-edge SaaS platforms to scale its business and reach a global audience.
+\end{description}
+
+
+\subsection{Project Context and Problematic }
+
+\subsubsection{Project Presentation}
+\raggedright Tripease is a novel approach of the B2B SaaS model that has been specially devised to enable the travel agencies in their shift towards adopting a complete online presence. In essence, the Tripease platform functions as an ecosystem that simplifies the obstacles of website development and customer management for travel entrepreneurs.
+
+This platform differentiates itself by incorporating artificial intelligence-based agents in order to facilitate the development of top-quality sites customized as per the unique needs of branding and catalog management of each travel agency. Furthermore, Tripease not only enables these agencies to create functional websites but also allows them to have their own dashboard wherein they can conduct customer relationship management and booking management.
+
+With the help of the Tripease web portal, travel agencies can save considerable time on setting up a complete online presence in addition to providing end customers with a quality user experience.
+
+Our web portal can be divided into four basic modules that include the following:
+\newpage %
+\begin{itemize}
+\item \textbf{User Authentication and Role Management: } This module handles platform security and manages user identities. Beyond basic login functionalities, it allows us to differentiate between user types. This enables platform administrators to manage agency profiles, subscription plans, and access rights, while standard travel agents are securely routed to their dedicated operational workspaces.
+
+\item \textbf{AI-Powered Website Generation: } This package represents the core axis of the project. By leveraging autonomous AI agents, the platform allows the user to automatically generate a fully functional digital storefront. The user simply provides their initial configuration—such as brand identity, preferred layouts, and specific travel catalogs—and the engine handles the complex web generation, structuring, and deployment processes.
+
+\item \textbf{CRM and Booking Management: } This module is dedicated to the day-to-day operational side of the travel agency, grouping the following functionalities:
+\begin{itemize}
+\item Centralized tracking of customer interactions and inquiries;
+\item Creation and management of travel packages, itineraries, and client reservations;
+\item Automation of customer communications and follow-ups.
+\end{itemize}
+
+\item \textbf{Dashboard and Monitoring: } This feature consists of a centralized workspace that provides real-time oversight of the agency's digital operations. It generates usage statistics in the form of graphs, tracks website performance (traffic and conversions), and allows users to monitor the status of their deployed web applications on the cloud infrastructure
+\end{itemize}
+\subsubsection{Problem Statement (Problematic):}
+\raggedright While the need for digital transformation may be quite evident, travel agencies face many difficulties in developing a competitive online presence. Today, these agencies are constrained by two possible approaches that seem far from ideal:
+
+Firstly, building a custom website costs an agency considerable time and money. Developing a website from scratch is impossible for small-medium-sized businesses that operate with limited resources. Secondly, using popular website builders or CMSs entails its own difficulties. Website building tools and systems like that are built for a generalized audience. They do not offer ready-made user interfaces tailored to travel business, flexible itineraries and bookings systems that are crucial for this particular type of company.
+
+Lastly, there is another issue connected to the fragmentation of tools used. Travel agencies usually use a dedicated tool for running their store (the client's side), and another one for managing operations (backend side) separately. This results in data fragmentation problems.
+
+Therefore, the problem this project intends to solve is the following:
+
+\vspace{0.2cm}
+\begin{center}
+\textit{"How can we leverage Artificial Intelligence to autonomously generate highly specialized, fully functional digital websites for each travel agency, while simultaneously unifying their public presence, backend operations and CRM within a single, accessible ecosystem?"}
+\end{center}
+\vspace{0.2cm}
+
+\subsection{Study of Existing Solutions}
+\raggedright To establish a clear positioning for Tripease, it is necessary to analyze the two traditional paths travel agencies take when attempting to digitize their operations. This study evaluates generic SaaS platforms and traditional custom development agencies based on the criteria of cost, speed, and industry-specific depth.
+\subsubsection{Review of Existing Solutions}
+
+\begin{itemize}
+    \item \textbf{Wix (Generic DIY Platforms):} Wix is a globally recognized cloud-based development platform that allows users to create HTML5 websites through the use of online drag-and-drop tools. While it offers a seemingly accessible entry point with a relatively "Low" monthly subscription cost, it is fundamentally a generic, industry-agnostic solution. For a travel agency, this presents a significant challenge: the platform lacks "Deep Travel Features" natively. Because the system is built for everyone—from photographers to restaurants—it does not provide the specialized data structures required for travel catalogs or complex booking logic. Consequently, a travel professional must spend "Weeks" in a "Do-it-yourself" capacity, manually configuring every element. This results in a "High" level of effort for the user, who must act as both designer and developer to bridge the gap between a blank template and a functional travel storefront.
+    \begin{center}
+        \includegraphics[width=0.7\textwidth]{wix.png}  
+        \captionof{figure}{Example of a generic Wix development interface}
+        \label{fig:wix_interface}
+    \end{center}
+
+    \item \textbf{Octasoft (Custom Software Agencies):} Octasoft represents the traditional software engineering service model, where a project is built from the ground up to meet the specific, manual requirements of a client. This approach ensures that the resulting platform is "Tailored" specifically to the agency's workflow and can indeed include "Deep Travel Features" if requested. However, this level of customization comes at a massive premium. The upfront cost is "Very High" , which often represents a prohibitive financial risk for small to medium travel businesses. Furthermore, the development lifecycle is notoriously slow, with time-to-launch spanning several "Weeks". From the agency manager's perspective, the effort remains "Medium" due to the constant need for technical meetings, requirement drafting, and feedback loops, making it an inefficient route for those needing to adapt quickly to market changes.
+    \begin{center}
+        \includegraphics[width=0.4\textwidth]{octasoft.png}  
+        \captionof{figure}{Octasoft Custom Software Agency Profile}
+        \label{fig:octasoft_profile}
+    \end{center}
+    \newpage %
+
+\end{itemize}
+
+ \subsubsection{Criticisms of Existing Solutions}
+\raggedright An evaluation of the current market landscape reveals that existing solutions fail to address the specific operational and financial constraints of modern travel agencies. These limitations can be categorized into four primary areas of concern:
+
+\begin{itemize}
+    \item \textbf{Financial and Temporal Inefficiency:} There is a distinct polarization between cost and deployment speed in the current market. Custom software development requires substantial upfront capital and extended development cycles often lasting several months, which poses a high financial risk for small to medium-sized agencies. Conversely, while generic DIY builders offer lower entry costs, they demand significant manual labor and weeks of configuration, resulting in an unacceptable delay in reaching the market.
+    
+    \item \textbf{Absence of Vertical AI and Industry Depth:} Most existing platforms are fundamentally industry-agnostic. They lack the "Deep Travel Features" necessary for sophisticated operations, such as specialized data structures for travel catalogs or complex booking logic. Because these tools are built for a general audience, they do not offer autonomous AI guidance or the dynamic itinerary optimization required to provide a competitive, high-end service.
+    
+    \item \textbf{Deficiencies in Personalization and Local Context:} Current alternatives often struggle to deliver truly personalized travel suggestions. These systems frequently fail to adapt to a user’s specific history or preferences and lack the sensitivity required for local context integration. This leads to generic recommendations that ignore regional nuances, such as cultural practices or specific local transportation realities, negatively impacting the final user experience.
+    
+    \item \textbf{Operational Disconnection and Data Silos:} Existing tools are primarily designed for the B2C planning experience, neglecting the essential B2B infrastructure needed for backend agency management. This disconnect forces agencies to manage their digital presence, customer relationships (CRM), and bookings through fragmented, non-integrated systems. This results in significant operational friction, data duplication, and an overall increase in the technical effort required to maintain a professional digital storefront.
+\end{itemize}
+
+\subsection{Proposed Solution \& Project Goals}
+
+\subsubsection{The Proposed Solution}
+\raggedright \textbf{Tripease} addresses the identified market gap by providing a vertical B2B SaaS platform that utilizes Generative Artificial Intelligence to automate the digital transformation of travel agencies. Unlike generic builders, Tripease leverages autonomous agents to generate high-fidelity, industry-specific websites that are natively integrated with travel catalogs and booking flows. By abstracting the technical complexities of design and cloud configuration, the platform allows travel professionals to launch a fully functional digital presence in minutes rather than weeks.
+
+\subsubsection{Project Goals}
+\raggedright The objectives of this project are divided into technical engineering milestones and business performance targets:
+
+\begin{itemize}
+    \item \textbf{Functional MVP:} Develop a production-ready Minimum Viable Product that supports autonomous website generation and integrated CRM functionalities.
+    \item \textbf{Automated Infrastructure:} Implement robust CI/CD pipelines using Vercel to ensure seamless, high-performance deployment for every generated storefront.
+    \item \textbf{Operational Efficiency:} Achieve a "minimal-effort" user experience, reducing the agency's technical workload to a single configuration form.
+    \item \textbf{Academic Validation:} Finalize the technical documentation and project requirements for the successful defense of this end-of-study graduation project.
+\end{itemize}
+
+\subsection{Adopted Methodology}
+
+\subsubsection{Methodologies Classification}
+\raggedright Selecting a development methodology involves choosing between the structured, sequential nature of traditional models and the iterative flexibility of modern approaches. Traditional models like the \textbf{V-Model} emphasize a top-down hierarchy where testing is mirrored against early design phases. While providing clear documentation, its linear nature makes it difficult to adapt to emerging technical challenges. In contrast, \textbf{Agile} methodologies prioritize incremental delivery and adaptability, allowing developers to respond to changes throughout the software lifecycle.
+
+\subsubsection{Chosen Approach: Scrum}
+\raggedright For the realization of the \textbf{Tripease} platform, the \textbf{Scrum} framework was adopted. This methodology is particularly suited for a dynamic SaaS environment for several key reasons:
+
+\begin{itemize}
+    \item \textbf{Iterative Progress:} The project is divided into time-boxed "Sprints," allowing for the continuous refinement of the AI-driven generation engine and UI components.
+    \item \textbf{Flexibility for Change:} Scrum facilitates rapid pivots, ensuring that the platform can adapt to new B2B requirements or cloud infrastructure adjustments without disrupting the overall timeline.
+    \item \textbf{DevOps Synergy:} The Agile philosophy aligns with the project's use of Vercel and automated CI/CD pipelines, supporting a "build-test-deploy" loop that ensures the platform is always in a functional state.
+    \item \textbf{Enhanced Transparency:} Regular backlog grooming and sprint reviews ensure that all technical and business milestones are tracked effectively, guaranteeing a high-quality final submission for the graduation project.
+        \begin{center}
+        \includegraphics[width=0.7\textwidth]{scrum_diagram.png}  
+        \captionof{figure}{Scrum Process}
+        \label{fig:octasoft_profile}
+    \end{center}
+\end{itemize}
+
+\subsection{Conclusion}
+\raggedright This first chapter has established the foundational context and justification for the Tripease project. We began by highlighting the urgent need for digital transformation within the travel sector and identified the core friction points agencies face with current market solutions—namely, the difficult trade-off between the high costs of custom development and the extensive manual effort required by generic platforms. By positioning Tripease as an AI-driven, travel-native B2B SaaS platform, we outlined a clear path to bridging this gap, offering rapid deployment and deep industry integration. Finally, we defined our technical and business objectives and selected the Scrum methodology to guide our iterative development process.
+
+With the business context and global vision now defined, the next chapter will transition from the "why" to the "what". Chapter 2 will focus on the Requirement Analysis, where we will identify the system's core actors, detail the specific functional and non-functional requirements, and visually model the platform's behavior through Use Case diagrams.
+
+
+
+
+
+
+\end{document}
