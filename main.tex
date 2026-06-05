@@ -1,0 +1,1408 @@
+﻿
+\documentclass[a4paper,12pt]{extarticle}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}        % proper font encoding for lmodern
+\usepackage{lmodern}            % provides all font shapes incl. bold+mono
+\usepackage{amsmath}
+\usepackage[hypcap=false]{caption}
+\usepackage[english]{babel}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage[colorinlistoftodos]{todonotes}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\usepackage{fancyhdr}
+\usepackage[hidelinks]{hyperref}
+\usepackage{bookmark}
+\usepackage{titlesec}
+\usepackage{multirow}
+\usepackage{geometry}
+\geometry{a4paper, margin=2.5cm}
+\setlength{\headheight}{14pt}
+\setlength{\marginparwidth}{2cm}
+\setlength{\emergencystretch}{3em}   % prevents Overfull \hbox warnings
+\graphicspath{{./images/}}
+
+% -------------------------------------------------------
+%  Header / Footer
+% -------------------------------------------------------
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
+\fancyhead[L]{\small\leftmark}
+\fancyfoot[C]{\thepage}
+
+% -------------------------------------------------------
+%  Section title formatting (to match academic style)
+% -------------------------------------------------------
+\titleformat{\section}[block]{\large\bfseries}{}{0em}{}[\titlerule]
+\titleformat{\subsection}[block]{\normalsize\bfseries}{\thesubsection\quad}{0em}{}
+\titleformat{\subsubsection}[block]{\normalsize\itshape\bfseries}{\thesubsubsection\quad}{0em}{}
+
+\begin{document}
+
+% ============================================================
+%  TITLE PAGE
+% ============================================================
+\begin{titlepage}
+\hypersetup{pageanchor=false}  % suppress duplicate page.1 anchor warning
+\newcommand{\HRule}{\rule{\linewidth}{0.5mm}}
+\center
+
+\includegraphics[width=0.9\textwidth]{banner.png}\\[1cm]
+\textsc{\Large Private graduate school of engineering and technology}\\[0.1cm]
+\textsc{\Large End-of-Study Project}\\[0.5cm]
+
+\HRule\\[0.4cm]
+{\huge\bfseries Tripease by Tabaani}\\[0.1cm]
+{\large\itshape AI-Powered Website Builder for Travel Agencies}\\[0.3cm]
+\HRule\\[2cm]
+
+\begin{minipage}{0.4\textwidth}
+  \begin{flushleft}\large
+    \emph{Prepared by:}\\
+    Med Aziz Gmaty
+  \end{flushleft}
+\end{minipage}
+~
+\begin{minipage}{0.4\textwidth}
+  \begin{flushright}\large
+    \emph{Supervised by:}\\
+    M. Hamza Moussi
+  \end{flushright}
+\end{minipage}\\[2cm]
+
+{\large July 2026}
+
+\vfill
+\end{titlepage}
+\hypersetup{pageanchor=true}   % re-enable anchors for the rest of the document
+
+% ============================================================
+%  FRONT MATTER
+% ============================================================
+\tableofcontents
+\newpage
+\renewcommand{\listfigurename}{List of Figures}
+\listoffigures
+\newpage
+
+% ============================================================
+%  CHAPTER 1 â€” DIVIDER PAGE  (mirrors page 4 of reference)
+% ============================================================
+\thispagestyle{empty}
+
+\vspace*{\fill}
+
+\begin{center}
+  \rule{\linewidth}{1.5pt}\\[0.4cm]
+  {\Huge\bfseries Chapter 1}\\[0.4cm]
+  {\LARGE\scshape General Context}\\[0.4cm]
+  \rule{\linewidth}{1.5pt}
+\end{center}
+
+\vspace*{\fill}
+\newpage
+
+% ============================================================
+%  CHAPTER 1 CONTENT
+% ============================================================
+\setcounter{section}{0}
+\section{General Context}
+\markboth{Chapter 1 â€” General Context}{Chapter 1 â€” General Context}
+
+% ----------------------------------------------------------
+\phantomsection
+\subsection*{Introduction}
+\addcontentsline{toc}{subsection}{Introduction}
+% ----------------------------------------------------------
+
+This chapter, entitled \textit{"General Context,"} aims to provide a comprehensive overview of the context of our project. First, we introduce the host organization and describe its mission and the challenges it addresses. We then carry out a study of existing solutions relevant to our problem space, examining both their strengths and their limitations. Finally, we present the proposed solution and describe the development methodology adopted throughout the project.
+
+% ----------------------------------------------------------
+\subsection{Context and Motivations}
+% ----------------------------------------------------------
+
+In this section, we introduce the context of the project and describe the host organization within which it was carried out. This includes an overview of the company's mission, its objectives, and the technical problem that motivated this work.
+
+\subsubsection{Presentation of the Host Organization}
+
+Tabaani Co is a Tunisian IT startup that specializes in developing innovative digital technologies for the tourism and travel industry. The company's mission is to democratize access to professional digital infrastructure for travel businesses of all sizes. By building intelligent, cloud-native solutions, Tabaani Co enables travel agencies to establish a competitive online presence without requiring significant technical expertise.
+
+\begin{center}
+  \includegraphics[width=0.22\textwidth]{logo.PNG}
+  \captionof{figure}{Tabaani Co â€” Company Logo}
+  \label{fig:company_logo}
+\end{center}
+
+\subsubsection{Project Presentation}
+
+The objective of this project is to develop \textbf{Tripease}, a B2B SaaS platform that enables travel agencies to automatically generate and manage their full online presence through the use of AI agents. The platform allows a travel business owner to provide a simple initial configuration â€” covering brand identity, service catalog, and preferred layout â€” and then autonomously produces a fully functional, deployment-ready website. Beyond website generation, Tripease also integrates customer relationship management (CRM), booking management, and operational analytics into a single unified dashboard, eliminating the need for fragmented third-party tools.
+
+% ----------------------------------------------------------
+\subsection{Study of Existing Solutions}
+% ----------------------------------------------------------
+
+To better understand the needs of the project and identify the most appropriate approach, we examine two categories of solutions currently used by travel agencies to establish their digital presence. The goal is to highlight their advantages while identifying the limitations that motivated the development of Tripease.
+
+\subsubsection{Review of Existing Solutions}
+
+In this section, we review two representative solutions from the current market: a generic website builder (Wix) and a traditional custom software agency (Octasoft). These two approaches represent the extremes of the existing landscape.
+
+\paragraph{Wix â€” Generic Website Builder}
+
+Wix is a globally recognized, cloud-based website creation platform. While it offers an accessible entry point through a drag-and-drop interface and a low monthly subscription cost, it is fundamentally industry-agnostic. For a travel agency, this means the platform lacks native support for travel catalogs, itinerary structures, or complex booking logic. Consequently, a travel professional must invest weeks of manual configuration with no guarantee of a professional result.
+
+\begin{center}
+  \includegraphics[width=0.65\textwidth]{wix.png}
+  \captionof{figure}{Wix â€” Generic Website Builder Interface}
+  \label{fig:wix_interface}
+\end{center}
+
+\paragraph{Octasoft â€” Custom Software Agency}
+
+Octasoft represents the traditional model of custom software development, where a platform is built from scratch to match the client's exact specifications. While this approach can deliver a fully tailored solution with deep travel-specific features, it comes at a very high upfront cost and requires development cycles that can span several months. This makes it financially inaccessible for the majority of small and medium-sized travel businesses.
+
+\begin{center}
+  \includegraphics[width=0.40\textwidth]{octasoft.png}
+  \captionof{figure}{Octasoft â€” Custom Software Agency}
+  \label{fig:octasoft_profile}
+\end{center}
+
+\subsubsection{Criticisms of Existing Solutions}
+
+The analysis of these solutions reveals two recurring shortcomings. First, there is a clear trade-off between cost and speed: generic builders are affordable but require significant manual effort, while custom development is powerful but prohibitively expensive and slow. Second, neither approach provides the integrated operational infrastructure â€” CRM, bookings, and analytics â€” that travel agencies need alongside their public website. Agencies are therefore forced to rely on multiple disconnected tools, leading to data fragmentation and operational inefficiency.
+
+% ----------------------------------------------------------
+\subsection{Proposed Solution}
+% ----------------------------------------------------------
+
+Our proposed solution is \textbf{Tripease}, a vertical B2B SaaS platform that leverages a team of specialized AI agents to automate the digital transformation of travel agencies. Given a simple onboarding configuration, the platform autonomously generates a fully functional, industry-specific website and deploys it under a dedicated subdomain. It simultaneously provides an integrated dashboard for managing bookings, CRM, content, and analytics â€” unifying the agency's entire digital operation within a single ecosystem.
+
+% ----------------------------------------------------------
+\subsection{Adopted Methodology}
+% ----------------------------------------------------------
+
+\subsubsection{Methodologies Overview}
+
+Software projects can be managed using either traditional sequential models or iterative agile frameworks. Traditional approaches such as the V-Model enforce a strict phase-by-phase progression, which, while providing clear documentation, offers limited flexibility when requirements evolve during development. Agile methodologies, by contrast, promote incremental delivery and continuous adaptation, making them better suited for dynamic, technology-intensive projects.
+
+\subsubsection{Chosen Approach: Scrum}
+
+For the development of the Tripease platform, we adopted the \textbf{Scrum} framework. This choice is motivated by the project's inherently iterative nature: the AI generation engine, the CMS, and the booking system each require continuous refinement based on real feedback. Scrum's time-boxed sprints allow us to deliver functional increments at the end of each cycle, while the backlog grooming process ensures that all requirements remain aligned with both academic and technical objectives.
+
+\begin{center}
+  \includegraphics[width=0.80\textwidth]{scrum_diagram.png}
+  \captionof{figure}{Scrum Process Diagram}
+  \label{fig:scrum_diagram}
+\end{center}
+
+% ----------------------------------------------------------
+\phantomsection
+\subsection*{Conclusion}
+\addcontentsline{toc}{subsection}{Conclusion}
+% ----------------------------------------------------------
+
+This first chapter provided the foundational context for the Tripease project. We introduced the host organization, Tabaani Co, and defined the problem faced by travel agencies seeking to establish a professional digital presence. Through an analysis of existing solutions, we identified key limitations in both generic website builders and custom development agencies. We then presented Tripease as an AI-driven platform designed to bridge this gap, and selected Scrum as the guiding methodology for its iterative development. The next chapter will focus on the requirements analysis, identifying the system's actors, use cases, and functional specifications.
+
+
+% ============================================================
+%  CHAPTER 2 â€” DIVIDER PAGE
+% ============================================================
+\newpage
+\thispagestyle{empty}
+
+\vspace*{\fill}
+\begin{center}
+  \rule{\linewidth}{1.5pt}\\[0.4cm]
+  {\Huge\bfseries Chapter 2}\\[0.4cm]
+  {\LARGE\scshape Requirements Analysis \& Sprint Planning}\\[0.4cm]
+  \rule{\linewidth}{1.5pt}
+\end{center}
+\vspace*{\fill}
+\newpage
+
+% ============================================================
+%  CHAPTER 2 CONTENT
+% ============================================================
+\setcounter{section}{1}
+\section{Requirements Analysis \& Sprint Planning}
+\markboth{Chapter 2 â€” Requirements Analysis \& Sprint Planning}{Chapter 2 â€” Requirements Analysis \& Sprint Planning}
+
+% ----------------------------------------------------------
+\phantomsection
+\subsection*{Introduction}
+\addcontentsline{toc}{subsection}{Introduction}
+% ----------------------------------------------------------
+
+This chapter is dedicated to the project's preliminary phase, referred to as Sprint~0. It identifies all stakeholders involved in the Tripease platform and their designated roles. It then provides a structured examination of both the functional and non-functional requirements elicited during the analysis process. Finally, it covers the sprint planning, the work environment, and the global architecture adopted for the platform.
+
+% ----------------------------------------------------------
+\subsection{Identifying Requirements}
+% ----------------------------------------------------------
+
+Before engaging in any development activity, it is essential to clearly identify the system's actors, define their expected interactions, and enumerate the requirements the platform must satisfy.
+
+\subsubsection{Identifying Actors}
+
+In the context of software engineering, an actor is any entity â€” human or automated â€” that interacts directly with the system. The Tripease platform involves four distinct actors:
+
+\begin{itemize}
+  \item \textbf{Guest:} An unauthenticated visitor who accesses a published travel agency website to browse listings, view destinations, and initiate a booking inquiry without creating an account.
+
+  \item \textbf{Provider (Travel Agency):} An authenticated business owner who uses the Tripease dashboard to configure their digital storefront, manage their service catalog, track bookings, and monitor platform analytics.
+
+  \item \textbf{Customer:} An authenticated end-user registered on a provider's published website via Firebase Authentication. Customers can manage their bookings, update their profiles, and interact with the agency's CRM system.
+
+  \item \textbf{Master Administrator:} A privileged platform operator who accesses the supervision console (\texttt{master.tabaani.com}) to perform global CRUD operations, monitor all providers, manage subscriptions, and enforce platform-wide security policies.
+\end{itemize}
+
+\subsubsection{Functional Requirements}
+
+The functional requirements are organized by actor, reflecting the specific capabilities each stakeholder expects from the system.
+
+\paragraph{Guest}
+\begin{itemize}
+  \item Browse published travel agency storefronts via subdomain routing.
+  \item View destination listings, travel packages, and pricing information.
+  \item Read blog posts, testimonials, and agency content.
+  \item Submit a booking inquiry or contact form without authentication.
+\end{itemize}
+
+\paragraph{Provider (Travel Agency)}
+\begin{itemize}
+  \item Register on the platform and complete the multi-step onboarding wizard.
+  \item Generate a complete, branded website from a single configuration form using AI agents.
+  \item Customize the website theme, colors, typography, and logo via the live editor.
+  \item Manage travel listings, packages, and itineraries (create, edit, delete).
+  \item Manage the CMS: publish blog posts, destinations, and testimonials.
+  \item Process and track customer booking reservations via the Booking Manager.
+  \item Publish the website to a chosen subdomain and manage domain settings.
+  \item Access the analytics dashboard for performance metrics and revenue reports.
+  \item Translate the entire platform into multiple languages using the Translation Agent.
+\end{itemize}
+
+\paragraph{Customer}
+\begin{itemize}
+  \item Register and authenticate on a provider's published website via Firebase Auth.
+  \item Browse the agency's catalog and request bookings for travel packages.
+  \item Manage booking history and personal profile information.
+  \item Receive automated follow-ups and communications managed by the CRM Agent.
+\end{itemize}
+
+\paragraph{Master Administrator}
+\begin{itemize}
+  \item Authenticate via a dedicated, role-protected login portal.
+  \item Perform full CRUD operations on all provider profiles across the platform.
+  \item Monitor all active bookings and published websites in real time.
+  \item Assign and modify subscription plans and provider permissions.
+  \item Access platform-wide logs and enforce security configurations.
+\end{itemize}
+
+\subsubsection{Non-Functional Requirements}
+
+Beyond functional capabilities, the Tripease platform must conform to a set of quality standards that govern its operational behavior:
+
+\begin{itemize}
+  \item \textbf{Performance:} The preview engine must reflect UI changes with near-zero latency using the \texttt{postMessage} architecture. API responses must be served within acceptable response time thresholds.
+  \item \textbf{Scalability:} The multi-tenant architecture must accommodate an increasing number of concurrent providers and their customer traffic without degradation.
+  \item \textbf{Security:} Row-Level Security (RLS) policies must enforce strict data isolation between tenants. Authentication tokens must be handled securely, and no sensitive credentials may be exposed client-side.
+  \item \textbf{Reliability:} The platform must implement retry logic with exponential backoff for transient failures and maintain high availability for all published storefronts.
+  \item \textbf{Usability:} The onboarding flow must allow a provider with no technical background to configure and publish a functional website within minutes.
+  \item \textbf{Internationalization:} The platform must fully support English, French, and Arabic, including Right-to-Left (RTL) layout rendering for Arabic.
+  \item \textbf{Maintainability:} The codebase must follow strict TypeScript conventions, enforce modular component architecture, and be covered by automated test suites.
+\end{itemize}
+
+% ----------------------------------------------------------
+\subsection{Managing the Project with Scrum}
+% ----------------------------------------------------------
+
+The Tripease project is managed using the Scrum agile framework. This methodology was chosen due to its iterative structure, which aligns naturally with the complexity and evolving nature of an AI-driven SaaS platform. Each sprint delivers a functional, tested, and deployable increment of the system.
+
+\subsubsection{Team Organization}
+
+\begin{itemize}
+  \item \textbf{Product Owner:} M. Hamza Moussi
+  \item \textbf{Scrum Master / Developer:} Med Aziz Gmaty
+\end{itemize}
+
+\subsubsection{Product Backlog}
+
+The product backlog consolidates all user stories identified for the platform, prioritized according to business value and technical dependency.
+
+\begin{center}
+\captionof{table}{Product Backlog}
+\label{tab:backlog}
+\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{|c|l|c|p{6.5cm}|c|}
+\hline
+\textbf{Epic} & \textbf{Sprint} & \textbf{ID} & \textbf{User Story} & \textbf{Priority} \\
+\hline
+\multirow{2}{*}{Auth} & \multirow{2}{*}{Sprint 1} & US 1.1 & As a provider, I want to register and log in to my workspace. & High \\
+\cline{3-5}
+ & & US 1.2 & As an admin, I want to authenticate via a role-protected portal. & High \\
+\hline
+\multirow{3}{*}{Onboarding} & \multirow{3}{*}{Sprint 2} & US 2.1 & As a provider, I want to complete an onboarding wizard selecting my template type. & High \\
+\cline{3-5}
+ & & US 2.2 & As a provider, I want to input my brand identity, catalog, and preferences. & High \\
+\cline{3-5}
+ & & US 2.3 & As a provider, I want the AI to generate my website automatically from my configuration. & High \\
+\hline
+\multirow{3}{*}{Dashboard} & \multirow{3}{*}{Sprint 3} & US 3.1 & As a provider, I want to manage my listings and travel packages. & High \\
+\cline{3-5}
+ & & US 3.2 & As a provider, I want to customize my website's theme and branding in real time. & Medium \\
+\cline{3-5}
+ & & US 3.3 & As a provider, I want to manage CMS content: blogs, destinations, testimonials. & Medium \\
+\hline
+\multirow{3}{*}{Booking \& CRM} & \multirow{3}{*}{Sprint 4} & US 4.1 & As a provider, I want to process and track customer booking reservations. & High \\
+\cline{3-5}
+ & & US 4.2 & As a customer, I want to register on a provider's site and manage my bookings. & High \\
+\cline{3-5}
+ & & US 4.3 & As a provider, I want the CRM Agent to automate customer follow-up communications. & Medium \\
+\hline
+\multirow{2}{*}{Publishing} & \multirow{2}{*}{Sprint 5} & US 5.1 & As a provider, I want to publish my website to a custom subdomain. & High \\
+\cline{3-5}
+ & & US 5.2 & As a provider, I want changes to my CMS content to reflect immediately on the live site. & High \\
+\hline
+\multirow{2}{*}{Admin Console} & \multirow{2}{*}{Sprint 6} & US 6.1 & As an admin, I want to monitor all providers, bookings, and published sites globally. & High \\
+\cline{3-5}
+ & & US 6.2 & As an admin, I want to manage provider subscriptions and platform-wide settings. & Medium \\
+\hline
+\end{tabular}
+\end{center}
+
+\subsubsection{Global Use Case Diagram}
+
+The global use case diagram below presents the high-level interactions between all identified actors and the Tripease system's primary functionalities.
+
+\begin{center}
+  \includegraphics[width=0.95\textwidth]{UseCase.png}
+  \captionof{figure}{Global Use Case Diagram}
+  \label{fig:use_case}
+\end{center}
+\newpage
+
+\subsubsection{Global Class Diagram}
+
+The class diagram below models the key entities of the platform and the relationships between them, forming the conceptual foundation of the Tripease database schema.
+
+\begin{center}
+  \includegraphics[width=0.95\textwidth]{Class_Diagram.png}
+  \captionof{figure}{Global Class Diagram}
+  \label{fig:class_diagram}
+\end{center}
+
+\subsubsection{Sprint Planning}
+
+Based on the product backlog and the complexity of each epic, the project is organized into six sprints. Each sprint has a fixed duration and delivers a testable, functional increment.
+
+\begin{center}
+\captionof{table}{Sprint Planning}
+\label{tab:sprint_planning}
+\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{|c|c|l|c|}
+\hline
+\textbf{Sprint} & \textbf{ID} & \textbf{Sprint Name} & \textbf{Estimation} \\
+\hline
+Sprint 1 & 1 & Authentication \& Role Management & 15 days \\
+\hline
+Sprint 2 & 2 & Onboarding \& AI Website Generation & 25 days \\
+\hline
+Sprint 3 & 3 & Dashboard \& CMS Development & 25 days \\
+\hline
+Sprint 4 & 4 & Booking Manager \& CRM Integration & 25 days \\
+\hline
+Sprint 5 & 5 & Publishing Pipeline \& Subdomain Routing & 20 days \\
+\hline
+Sprint 6 & 6 & Master Admin Console \& Monitoring & 20 days \\
+\hline
+\end{tabular}
+\end{center}
+
+% ----------------------------------------------------------
+\subsection{Work Environment}
+% ----------------------------------------------------------
+
+This section describes the programming languages, frameworks, libraries, and software tools used throughout the development of the Tripease platform.
+
+\subsubsection{Development Environment}
+
+\begin{center}
+\captionof{table}{Development Technologies}
+\label{tab:dev_env}
+\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{|l|p{9cm}|}
+\hline
+\textbf{Technology} & \textbf{Description} \\
+\hline
+React 18 + TypeScript & Primary frontend framework using functional components and strict type safety. \\
+\hline
+Vite & High-performance build tool with HMR support and optimized code splitting. \\
+\hline
+Tailwind CSS & Utility-first CSS framework for consistent, responsive styling across all components. \\
+\hline
+shadcn/ui + Radix UI & Accessible, composable component library providing the platform's design system. \\
+\hline
+TanStack React Query & Server-state management library handling data fetching, caching, and synchronization. \\
+\hline
+React Hook Form + Zod & Form management and runtime schema validation for all user inputs. \\
+\hline
+Supabase (PostgreSQL) & Primary relational database with Row-Level Security for multi-tenant data isolation. \\
+\hline
+Supabase Edge Functions & Serverless runtime environment hosting the AI content generation pipeline. \\
+\hline
+Firebase Auth & Authentication provider for public site customers (Google and email login). \\
+\hline
+react-i18next & Internationalization framework supporting English, French, and Arabic (RTL). \\
+\hline
+\end{tabular}
+\end{center}
+\newpage
+
+\subsubsection{Software Environment}
+
+\begin{center}
+\captionof{table}{Software Tools}
+\label{tab:software_env}
+\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{|l|p{9cm}|}
+\hline
+\textbf{Tool} & \textbf{Description} \\
+\hline
+Visual Studio Code & Primary code editor with TypeScript and ESLint integrations. \\
+\hline
+Bun & Fast JavaScript runtime and package manager used for dependency management and builds. \\
+\hline
+Vercel & CI/CD platform providing automatic deployments, preview URLs, and global CDN. \\
+\hline
+Supabase Dashboard & Web-based interface for managing database migrations, RLS policies, and Edge Functions. \\
+\hline
+Draw.io & Diagramming tool used for UML modeling (use case, class, and sequence diagrams). \\
+\hline
+Git / GitHub & Version control system for collaborative development and release management. \\
+\hline
+Overleaf (LaTeX) & Document composition system used to write and format this end-of-study report. \\
+\hline
+\end{tabular}
+\end{center}
+
+% ----------------------------------------------------------
+\subsection{Architecture}
+% ----------------------------------------------------------
+
+\subsubsection{Global Platform Architecture}
+
+The Tripease platform is built on a multi-tenant, subdomain-based architecture. At its core, a single Supabase PostgreSQL database stores all provider data, CMS content, and booking records. Row-Level Security policies enforce strict tenant isolation at the database level, ensuring that no provider can access another's data. Published websites are served via Vercel's global CDN and resolved through wildcard DNS routing (\texttt{*.tabaani.com}). The frontend communicates with Supabase through a RESTful API, while the AI generation pipeline runs inside isolated Edge Functions.
+
+\begin{center}
+  \includegraphics[width=0.7\textwidth]{architecture.png}
+  \captionof{figure}{Global Platform Architecture}
+  \label{fig:global_arch}
+\end{center}
+
+
+% ----------------------------------------------------------
+\phantomsection
+\subsection*{Conclusion}
+\addcontentsline{toc}{subsection}{Conclusion}
+% ----------------------------------------------------------
+
+In this chapter, we have identified and described the four actors of the Tripease platform and detailed their functional requirements. We also established the non-functional quality constraints the system must satisfy. The product backlog and sprint planning table provide a structured roadmap for the iterative development process. Finally, the work environment section enumerated the technologies and tools selected for the project, and the architecture section illustrated the multi-tenant design and the preview engine's technical approach. The following chapters will present the implementation of each sprint in detail.
+% ============================================================
+%  CHAPTER 3 â€” DIVIDER PAGE
+% ============================================================
+\newpage
+\thispagestyle{empty}
+
+\vspace*{\fill}
+\begin{center}
+  \rule{\linewidth}{1.5pt}\\[0.4cm]
+  {\Huge\bfseries Chapter 3}\\[0.4cm]
+  {\LARGE\scshape Sprint 1 : Authentication \& Role Management}\\[0.4cm]
+  \rule{\linewidth}{1.5pt}
+\end{center}
+\vspace*{\fill}
+\newpage
+
+% ============================================================
+%  CHAPTER 3 CONTENT
+% ============================================================
+\setcounter{section}{2}
+\section{Sprint 1 : Authentication \& Role Management}
+\markboth{Chapter 3 â€” Sprint 1 : Authentication \& Role Management}{Chapter 3 â€” Sprint 1 : Authentication \& Role Management}
+
+% ----------------------------------------------------------
+\phantomsection
+\subsection*{Introduction}
+\addcontentsline{toc}{subsection}{Introduction}
+% ----------------------------------------------------------
+
+This chapter details the execution of Sprint 1, which focuses on developing a robust and secure authentication system for the Tripease platform. Given the multi-tenant nature of the platform, implementing a reliable role management system is essential to differentiate between platform administrators, travel agency owners, and their end-customers. We will explore the Triple-Identity architecture, the integration of Supabase and Firebase, and the security policies enforced to isolate data.
+
+% ----------------------------------------------------------
+\subsection{Objective}
+% ----------------------------------------------------------
+
+The primary objective of Sprint 1 is to establish a secure, scalable, and isolated authentication infrastructure. This involves creating distinct login flows and role-based access control (RBAC) mechanisms for three distinct user types:
+\begin{itemize}
+    \item \textbf{Providers (Business Owners):} Managing their travel agencies via the Tripease dashboard.
+    \item \textbf{Customers (End-Users):} Tourists and travelers accessing the published websites.
+    \item \textbf{Master Administrators:} Platform operators overseeing the entire system via a dedicated console.
+\end{itemize}
+
+% ----------------------------------------------------------
+\subsection{Authentication Architecture Overview}
+% ----------------------------------------------------------
+
+To meet the security and scalability requirements, Tripease employs a \textbf{Triple-Identity System}. This design choice strictly separates the different types of users at the infrastructure level.
+
+\subsubsection{Triple-Identity System}
+
+
+
+The architecture assigns specific authentication providers and data storage strategies based on the user's role:
+\begin{itemize}
+    \item \textbf{Builder Auth:} Handled by Supabase Auth (Email/Magic Link), providing access to the Business Dashboard. User identities are stored in the \texttt{auth.users} table.
+    \item \textbf{Customer Auth:} Handled by Firebase Auth (Google/Email), providing access to the public-facing travel sites. This isolates high-volume public traffic from the core platform database.
+    \item \textbf{Master Admin Auth:} Handled by Supabase Auth combined with a specific \texttt{admin} role. Access is restricted to the platform-wide control console.
+\end{itemize}
+
+\subsubsection{Technologies Used}
+
+\begin{itemize}
+    \item \textbf{Supabase Auth:} Utilized for its deep integration with PostgreSQL, allowing us to leverage Row-Level Security (RLS) directly tied to the user's identity.
+    \item \textbf{Firebase Auth:} Chosen for its high availability and ease of integrating social logins (like Google Auth) for end-consumers without putting load on the primary database.
+\end{itemize}
+
+% ----------------------------------------------------------
+\subsection{Implementation Details}
+% ----------------------------------------------------------
+
+\subsubsection{Provider Authentication (Builder Auth)}
+
+\begin{center}
+  \includegraphics[width=0.7\textwidth]{provider_auth.png}
+  \captionof{figure}{Provider Login and Registration Interface}
+  \label{fig:provider_auth}
+\end{center}
+
+Providers register and authenticate using Supabase Auth. Upon successful registration, a corresponding record is automatically generated in the \texttt{provider\_profiles} table via database triggers. This profile holds their business settings, selected template type, and subdomain information. Supabase issues a JSON Web Token (JWT) that is securely stored and used to authenticate subsequent API requests.
+
+\subsubsection{Customer Authentication (Public Sites)}
+
+\begin{center}
+  \includegraphics[width=0.7\textwidth]{customer_auth.png}
+  \captionof{figure}{Customer Authentication Interface via Firebase}
+  \label{fig:customer_auth}
+\end{center}
+
+For the published travel websites, customers log in using Firebase Authentication. By decoupling customer authentication from Supabase, we ensure that public site traffic remains scalable and does not impact the performance of the builder dashboard. Customer profile data is mapped and synchronized to a dedicated \texttt{customer\_profiles} table to enable booking and CRM features.
+
+\subsubsection{Master Administrator Authentication}
+
+\begin{center}
+  \includegraphics[width=0.7\textwidth]{admin_auth.png}
+  \captionof{figure}{Master Administrator Login Portal}
+  \label{fig:admin_auth}
+\end{center}
+
+Master administrators authenticate through a dedicated, isolated portal (\texttt{master.\allowbreak tabaani.com}). After logging in via Supabase Auth, their JWT is verified against the \texttt{admin\_users} table. This role-protected access allows administrators to perform global CRUD operations, monitor bookings, and manage provider subscriptions through secure Remote Procedure Calls (RPCs).
+
+% ----------------------------------------------------------
+\subsection{Security and Role-Based Access Control (RBAC)}
+% ----------------------------------------------------------
+
+\begin{center}
+  \includegraphics[width=0.8\textwidth]{rbac_flow.png}
+  \captionof{figure}{Role-Based Access Control and Data Isolation}
+  \label{fig:rbac_flow}
+\end{center}
+
+The separation of identities ensures three critical security principles:
+\begin{enumerate}
+    \item \textbf{Data Isolation (Security):} Through PostgreSQL Row-Level Security (RLS) policies, providers are restricted to accessing only their own data. A provider's JWT is automatically validated against the \texttt{provider\_id} column in all database queries.
+    \item \textbf{Traffic Isolation (Scalability):} By directing public consumer traffic to Firebase, the core Supabase infrastructure is protected from sudden traffic spikes on published websites.
+    \item \textbf{Platform Control:} Master administrators rely on server-side validation. The backend enforces security via an \texttt{is\_admin()} RPC function, ensuring that sensitive global operations cannot be accessed or manipulated from the client side.
+\end{enumerate}
+
+% ----------------------------------------------------------
+\phantomsection
+\subsection*{Conclusion}
+\addcontentsline{toc}{subsection}{Conclusion}
+% ----------------------------------------------------------
+
+Sprint 1 successfully laid the security and identity foundation for the Tripease platform. By implementing a Triple-Identity System utilizing both Supabase and Firebase, we established a highly secure, scalable, and isolated environment for all actors. This robust authentication architecture ensures that providers can safely manage their businesses while customers enjoy a seamless booking experience. With user identities and roles clearly defined, the platform is now ready to proceed to Sprint 2, which will focus on the Onboarding process and AI Website Generation.
+% ============================================================
+%  CHAPTER 4 â€” DIVIDER PAGE
+% ============================================================
+\newpage
+\thispagestyle{empty}
+
+\vspace*{\fill}
+\begin{center}
+  \rule{\linewidth}{1.5pt}\\[0.4cm]
+  {\Huge\bfseries Chapter 4}\\[0.4cm]
+  {\LARGE\scshape Sprint 2 : Onboarding \& AI Website Generation}\\[0.4cm]
+  \rule{\linewidth}{1.5pt}
+\end{center}
+\vspace*{\fill}
+\newpage
+
+% ============================================================
+%  CHAPTER 4 CONTENT
+% ============================================================
+\setcounter{section}{3}
+\section{Sprint 2 : Onboarding \& AI Website Generation}
+\markboth{Chapter 4 â€” Sprint 2 : Onboarding \& AI Website Generation}{Chapter 4 â€” Sprint 2 : Onboarding \& AI Website Generation}
+
+% ----------------------------------------------------------
+\phantomsection
+\subsection*{Introduction}
+\addcontentsline{toc}{subsection}{Introduction}
+% ----------------------------------------------------------
+
+This chapter focuses on the second sprint, dedicated to developing the provider onboarding experience and the core AI-powered website generation engine. The primary objective is to allow travel and event business owners to easily define their brand, catalog, and preferences, and then leverage a unified team of AI agents to instantly generate a fully functional, deployment-ready website.
+
+% ----------------------------------------------------------
+\subsection{Objective}
+% ----------------------------------------------------------
+
+The goal of Sprint 2 is to minimize the friction of establishing a digital presence. Instead of manually building a website block by block, providers complete a guided setup wizard. Upon completion, the system automatically provisions their profile, generates initial CMS content (like blog posts and listings), and renders a high-performance preview using a customized template.
+
+% ----------------------------------------------------------
+\subsection{Onboarding Workflow Architecture}
+% ----------------------------------------------------------
+
+The onboarding process is structured as a multi-step wizard, guiding the provider logically through the necessary configuration.
+
+\subsubsection{Multi-Step Wizard Process}
+
+The wizard captures the provider's intent through a sequence of focused steps:
+\begin{itemize}
+    \item \textbf{Business Type Selection:} The provider selects their industry (e.g., Travel or Event). This selection determines which underlying UI template and data schema will be used.
+    \item \textbf{Business Information:} Capturing core company details, contact information, and social links.
+    \item \textbf{Initial Offerings:} Inputting the first set of services, travel packages, or events to populate the catalog.
+    \item \textbf{Brand Tone \& Aesthetics:} Selecting color palettes, typography preferences, and uploading logos.
+    \item \textbf{Plan Selection:} Choosing the appropriate subscription tier for the platform.
+\end{itemize}
+
+\begin{center}
+  \includegraphics[width=0.8\textwidth]{onboarding_wizard.png}
+  \captionof{figure}{Onboarding Wizard Interface}
+  \label{fig:onboarding_wizard}
+\end{center}
+
+\subsubsection{State Management \& Database Integration}
+
+The state of the onboarding wizard is managed centrally using React's Context API (\texttt{OnboardingContext}). This ensures that data persists seamlessly across steps without unnecessary database writes. Once the final step is completed and confirmed, the system executes a single, atomic insertion into the \texttt{provider\_profiles} table via Supabase, initializing the provider's environment with \texttt{is\_published=false}.
+
+% ----------------------------------------------------------
+\subsection{AI Website Generation Engine}
+% ----------------------------------------------------------
+
+Once the onboarding configuration is saved, the Tripease platform utilizes its "AI Super Agents Team" to construct the website.
+
+\subsubsection{AI Super Agents Team}
+
+Rather than a single monolithic model, the AI engine is composed of specialized agents running as Supabase Edge Functions:
+\begin{itemize}
+    \item \textbf{Listing Agent:} Automatically refines and expands the provider's initial offerings into detailed, compelling service descriptions.
+    \item \textbf{Content Agent:} Crafts SEO-optimized marketing copy, introductory blog posts, and foundational text for the website's landing page based on the specified brand tone.
+    \item \textbf{Translation Agent:} Prepares the generated content for localization, enabling the platform to seamlessly support Arabic, French, and English from day one.
+\end{itemize}
+
+\begin{center}
+  \includegraphics[width=0.8\textwidth]{ai_agents_pipeline.png}
+  \captionof{figure}{AI Agents Content Generation Pipeline}
+  \label{fig:ai_agents_pipeline}
+\end{center}
+
+\subsubsection{Zero-Latency Preview Engine}
+
+After generation, the provider is immediately redirected to the Dashboard where they can preview their new site. Tripease implements a high-performance preview engine using a sophisticated \texttt{postMessage} architecture. 
+
+Instead of forcing the preview iframe to poll the database for updatesâ€”which introduces a 3-5 second delayâ€”the parent editor pushes state changes directly to the iframe via \texttt{postMessage(INITIAL\_DATA)}. This eliminates duplicate fetching and provides near-instantaneous visual feedback as the provider continues to tweak their branding.
+
+% ----------------------------------------------------------
+\subsection{Implementation Details \& User Interface}
+% ----------------------------------------------------------
+
+To ensure fast load times during editing, the platform employs \textbf{Dynamic Template Loading}. Using \texttt{React.lazy}, the system only loads the specific template code required by the provider's business type (e.g., the "Modern Travel" template), reducing the initial bundle size by approximately 85\%.
+
+This highly optimized frontend, combined with the AI backend, results in an experience where a provider goes from registration to viewing a personalized, fully populated website in a matter of minutes.
+
+% ----------------------------------------------------------
+\phantomsection
+\subsection*{Conclusion}
+\addcontentsline{toc}{subsection}{Conclusion}
+% ----------------------------------------------------------
+
+Sprint 2 successfully automated the most complex aspect of digital transformation for our users: website creation. By combining a streamlined onboarding wizard, a team of specialized AI agents for content generation, and a zero-latency preview engine, we have created a powerful, low-friction entry point for travel and event businesses. The next phase, Sprint 3, will focus on the Dashboard and Content Management System (CMS), granting providers granular control over their newly generated platforms.
+
+% ============================================================
+%  CHAPTER 5 â€” DIVIDER PAGE
+% ============================================================
+\newpage
+\thispagestyle{empty}
+
+\vspace*{\fill}
+\begin{center}
+  \rule{\linewidth}{1.5pt}\\[0.4cm]
+  {\Huge\bfseries Chapter 5}\\[0.4cm]
+  {\LARGE\scshape Sprint 3 : Dashboard \& CMS Development}\\[0.4cm]
+  \rule{\linewidth}{1.5pt}
+\end{center}
+\vspace*{\fill}
+\newpage
+
+% ============================================================
+%  CHAPTER 5 CONTENT
+% ============================================================
+\setcounter{section}{4}
+\section{Sprint 3 : Dashboard \& CMS Development}
+\markboth{Chapter 5 â€” Sprint 3 : Dashboard \& CMS Development}{Chapter 5 â€” Sprint 3 : Dashboard \& CMS Development}
+
+% ----------------------------------------------------------
+\phantomsection
+\subsection*{Introduction}
+\addcontentsline{toc}{subsection}{Introduction}
+% ----------------------------------------------------------
+
+This chapter presents Sprint 3, which focuses on building the provider's central control hub: the Dashboard and the Content Management System (CMS). After completing onboarding and website generation in the previous sprint, providers require a robust, intuitive environment to continuously manage their digital presence. This sprint delivers a modular dashboard interface, a live website customizer, and a comprehensive CMS supporting multiple content entities across both travel and event business types.
+
+% ----------------------------------------------------------
+\subsection{Objective}
+% ----------------------------------------------------------
+
+The primary goal of Sprint 3 is to empower providers with granular control over every aspect of their website and business data. This includes managing their service catalog, customizing branding in real time, and publishing rich CMS content such as blog posts, destinations, and testimonials â€” all from a single, unified dashboard interface.
+
+% ----------------------------------------------------------
+\subsection{Dashboard Architecture}
+% ----------------------------------------------------------
+
+The Dashboard (\texttt{DashboardPage.tsx}) serves as the central command center for every authenticated provider. It is structured around a modular architecture where each feature domain is encapsulated in an independent, lazy-loaded component, ensuring fast initial rendering and a clean separation of concerns.
+
+\subsubsection{Module Organization}
+
+The dashboard is organized into the following specialized modules:
+
+\begin{itemize}
+    \item \textbf{WebsiteCustomizer:} A live theme and branding editor allowing providers to modify color schemes, typography, and logo assets with real-time preview feedback.
+    \item \textbf{ListingManager:} A full CRUD interface for managing travel packages, event sessions, pricing tiers, and availability windows.
+    \item \textbf{BookingManager:} A reservation processing module with calendar integration, status tracking, and revenue analytics.
+    \item \textbf{CMS Suite:} A template-aware content management system supporting blog posts, destinations, testimonials, event speakers, and event schedules.
+    \item \textbf{AI Agents Panel:} An integrated interface to trigger the Listing Agent, Content Agent, and Translation Agent on demand.
+\end{itemize}
+
+\subsubsection{Performance Strategy: Dynamic Module Loading}
+
+To maintain a fast and responsive interface, all dashboard modules are loaded on demand using \texttt{React.lazy} and \texttt{Suspense}. This approach ensures that only the modules relevant to the provider's current view are fetched and parsed by the browser, significantly reducing the time-to-interactive on initial page load.
+
+\begin{center}
+  \includegraphics[width=0.90\textwidth]{dashboard_overview.png}
+  \captionof{figure}{Provider Dashboard â€” Main Interface}
+  \label{fig:dashboard_overview}
+\end{center}
+
+% ----------------------------------------------------------
+\subsection{Website Customizer}
+% ----------------------------------------------------------
+
+\subsubsection{Live Theme Editor}
+
+The \textbf{WebsiteCustomizer} component provides a split-pane interface: the left panel exposes editable branding controls (color pickers, font selectors, logo uploader), while the right panel renders a live preview of the provider's published template reflecting every change in real time.
+
+This real-time synchronization is achieved through the \texttt{postMessage} architecture established in Sprint 2. When a provider adjusts a CSS variable â€” for example, changing the primary brand color â€” the parent editor dispatches the updated configuration object directly to the embedded preview iframe, eliminating any need for a database round-trip.
+
+\subsubsection{Asset Management}
+
+Provider logos and media assets are uploaded directly to \textbf{Supabase Storage}. Upon a successful upload, the public URL is persisted to the \texttt{provider\_profiles} table. This ensures that all published websites consistently reference the correct, CDN-served assets.
+
+\begin{center}
+  \includegraphics[width=0.85\textwidth]{website_customizer.png}
+  \captionof{figure}{Website Customizer â€” Live Theme Editor}
+  \label{fig:website_customizer}
+\end{center}
+
+% ----------------------------------------------------------
+\subsection{Content Management System (CMS)}
+% ----------------------------------------------------------
+
+\subsubsection{CMS Database Schema}
+
+The CMS layer is built on a set of dedicated PostgreSQL tables, each scoped to a provider via a \texttt{provider\_id} foreign key. Row-Level Security policies enforce that providers can only read and write their own content, while a public read policy allows published content to be visible on the live website.
+
+The core CMS entities are:
+
+\begin{itemize}
+    \item \textbf{blog\_posts:} Title, excerpt, full content, featured image, author, category, and publication date.
+    \item \textbf{destinations:} Name, description, location code, and cover image â€” used by travel agency templates.
+    \item \textbf{testimonials:} Author, company, review content, star rating, and avatar image.
+    \item \textbf{event\_speakers:} Name, professional title, company, biography, and profile photo â€” used by event templates.
+    \item \textbf{event\_schedule:} Session title, description, start/end times, location, and linked speaker.
+\end{itemize}
+
+All CMS tables share a consistent structure: an immutable \texttt{created\_at} timestamp, an \texttt{updated\_at} field for audit purposes, and a cascade-delete relationship ensuring that removing a provider profile automatically removes all associated content.
+
+\subsubsection{Content Publishing Flow}
+
+The content creation workflow follows a strict validation pipeline before any data reaches the database. A provider filling a blog post form triggers Zod schema validation on the client side, ensuring that required fields meet minimum length and type constraints. Once validated, the data is submitted to Supabase via an atomic \texttt{INSERT} or \texttt{UPDATE} operation. React Query then invalidates the relevant cache keys, causing the \texttt{PublicSiteViewer} to refetch and immediately reflect the new content on the live website.
+
+\begin{center}
+  \includegraphics[width=0.85\textwidth]{cms_interface.png}
+  \captionof{figure}{CMS Interface â€” Blog Post Editor}
+  \label{fig:cms_interface}
+\end{center}
+
+\subsubsection{Template-Aware CMS}
+
+A key design decision in the CMS architecture is its awareness of the provider's \texttt{template\_type}. When a provider whose business type is \textit{Travel} accesses the CMS, the interface presents destination management and travel blog tools. Conversely, an \textit{Event} provider is presented with speaker profile management and session scheduling tools. This contextual rendering is governed by the \texttt{template\_type} field in \texttt{provider\_profiles}, ensuring that providers are never exposed to irrelevant content forms.
+
+% ----------------------------------------------------------
+\subsection{Listing Manager}
+% ----------------------------------------------------------
+
+The \textbf{ListingManager} component provides providers with a complete CRUD interface for their service catalog. For travel agencies, this corresponds to managing travel packages and itineraries; for event businesses, it covers session tickets and pricing tiers.
+
+Each listing record stores a title, description, pricing information, availability windows, and SEO metadata. Listings are directly linked to the booking system, enabling seamless end-to-end flow from catalog discovery to reservation confirmation. Bulk operations are also supported, allowing providers to update pricing or availability across multiple listings simultaneously.
+
+% ----------------------------------------------------------
+\subsection{Sprint 3 Use Case Diagram}
+% ----------------------------------------------------------
+
+The use case diagram below captures the interactions between the Provider actor and the Dashboard features delivered during this sprint.
+
+\begin{center}
+  \includegraphics[width=0.95\textwidth]{sprint3_usecase.png}
+  \captionof{figure}{Sprint 3 â€” Dashboard \& CMS Use Case Diagram}
+  \label{fig:sprint3_usecase}
+\end{center}
+
+% ----------------------------------------------------------
+\phantomsection
+\subsection*{Conclusion}
+\addcontentsline{toc}{subsection}{Conclusion}
+% ----------------------------------------------------------
+
+Sprint 3 transformed the Tripease platform from a generation engine into a fully operational business management hub. By delivering a modular, high-performance dashboard, a live theme editor, and a template-aware CMS, providers now have complete, granular control over every facet of their digital presence. The data isolation guarantees established by Row-Level Security ensure that this multi-tenant environment remains secure as the provider base grows. Sprint 4 will build upon this foundation by introducing the Booking Manager and CRM Agent, completing the platform's operational capabilities.
+
+% ============================================================
+%  CHAPTER 6 â€” DIVIDER PAGE
+% ============================================================
+\newpage
+\thispagestyle{empty}
+
+\vspace*{\fill}
+\begin{center}
+  \rule{\linewidth}{1.5pt}\\[0.4cm]
+  {\Huge\bfseries Chapter 6}\\[0.4cm]
+  {\LARGE\scshape Sprint 4 : Booking Manager \& CRM Integration}\\[0.4cm]
+  \rule{\linewidth}{1.5pt}
+\end{center}
+\vspace*{\fill}
+\newpage
+
+% ============================================================
+%  CHAPTER 6 CONTENT
+% ============================================================
+\setcounter{section}{5}
+\section{Sprint 4 : Booking Manager \& CRM Integration}
+\markboth{Chapter 6 â€” Sprint 4 : Booking Manager \& CRM Integration}{Chapter 6 â€” Sprint 4 : Booking Manager \& CRM Integration}
+
+% ----------------------------------------------------------
+\phantomsection
+\subsection*{Introduction}
+\addcontentsline{toc}{subsection}{Introduction}
+% ----------------------------------------------------------
+
+This chapter covers Sprint 4, which focuses on completing the platform's operational backbone by delivering a full-featured Booking Manager and an integrated Customer Relationship Management (CRM) system. While previous sprints established the provider's digital identity and content infrastructure, this sprint closes the commercial loop by enabling providers to process reservations, manage customer profiles, and automate follow-up communications â€” all from within the Tripease ecosystem.
+
+% ----------------------------------------------------------
+\subsection{Objective}
+% ----------------------------------------------------------
+
+The objectives of Sprint 4 are threefold. First, to build a robust reservation processing system that handles the full lifecycle of a booking â€” from customer inquiry through to confirmation and tracking. Second, to implement customer-facing authentication via Firebase Auth on published websites, enabling travelers to create accounts and manage their reservations. Third, to integrate the CRM Agent, which automates customer follow-up communications to reduce provider workload and improve customer retention.
+
+% ----------------------------------------------------------
+\subsection{Booking System Architecture}
+% ----------------------------------------------------------
+
+\subsubsection{Database Schema}
+
+The booking system is centered on the \texttt{bookings} table in the Supabase PostgreSQL database. Each record links a provider, a specific listing, and a customer, and carries the full state of the reservation:
+
+\begin{itemize}
+    \item \textbf{provider\_id:} Foreign key to \texttt{provider\_profiles}, establishing multi-tenant ownership.
+    \item \textbf{listing\_id:} Foreign key to the specific travel package or event session being booked.
+    \item \textbf{customer\_email / customer\_name:} Contact details captured at booking time.
+    \item \textbf{status:} An enumerated field tracking the booking through its lifecycle â€” \texttt{pending}, \texttt{confirmed}, \texttt{cancelled}, or \texttt{completed}.
+    \item \textbf{booking\_date / travel\_date:} Timestamps for audit and scheduling.
+    \item \textbf{total\_price:} The computed reservation value, used for revenue analytics.
+\end{itemize}
+
+Row-Level Security policies ensure that providers can only access bookings belonging to their own \texttt{provider\_id}, while customers can read only their own reservation records through the Firebase-authenticated session.
+
+\subsubsection{Booking Lifecycle}
+
+The booking process follows a well-defined state machine. A customer browsing a published travel website submits an inquiry form, which creates a \texttt{pending} booking record in the database. The provider receives a notification in the Booking Manager and can review the request details before confirming or declining it. Upon confirmation, the status transitions to \texttt{confirmed} and the customer is notified. After the travel date has passed, the booking is automatically marked \texttt{completed} by a scheduled database function.
+
+\begin{center}
+  \includegraphics[width=1\textwidth]{booking_manager.png}
+  \captionof{figure}{Booking Manager â€” Reservation Dashboard}
+  \label{fig:booking_manager}
+\end{center}
+
+% ----------------------------------------------------------
+\subsection{BookingManager Component}
+% ----------------------------------------------------------
+
+The \textbf{BookingManager} component within the provider dashboard presents a comprehensive view of all reservations. It is organized into three tabs:
+
+\begin{itemize}
+    \item \textbf{Pending:} Incoming inquiries awaiting provider action.
+    \item \textbf{Confirmed:} Active reservations with upcoming travel dates, displayed in a calendar view.
+    \item \textbf{History:} A complete audit log of past and cancelled bookings for reporting purposes.
+\end{itemize}
+
+Each booking card displays the customer's name, selected package, requested dates, and total value. Providers can confirm, cancel, or request more information directly from the dashboard. All status transitions trigger real-time cache invalidation via React Query, ensuring the displayed data is always current.
+
+\subsubsection{Revenue Analytics}
+
+The Booking Manager also exposes a summary analytics panel displaying key performance indicators aggregated from the \texttt{bookings} table: total revenue for the current month, number of active confirmations, average booking value, and a conversion rate comparing inquiries to confirmed reservations.
+
+\begin{center}
+  \includegraphics[width=1\textwidth]{booking_analytics.png}
+  \captionof{figure}{Booking Manager â€” Revenue Analytics Panel}
+  \label{fig:booking_analytics}
+\end{center}
+
+% ----------------------------------------------------------
+\subsection{Customer Authentication on Published Sites}
+% ----------------------------------------------------------
+
+\subsubsection{Firebase Auth Integration}
+
+As designed in the Triple-Identity Architecture, customer authentication on published travel websites is handled exclusively by \textbf{Firebase Authentication}. This architectural decision intentionally isolates public-facing consumer traffic from the core Supabase infrastructure, protecting the builder platform from traffic spikes and ensuring independent scalability.
+
+Customers can register and sign in using their email address or their Google account via OAuth. Upon successful authentication, Firebase issues a token that is mapped to a corresponding record in the \texttt{customer\_profiles} table within Supabase. This mapping links the Firebase identity to the provider's data domain, enabling booking records to be associated with specific customer accounts.
+
+\subsubsection{Customer Profile Management}
+
+Once authenticated, a customer on a published travel website can access a personal member area where they can:
+
+\begin{itemize}
+    \item View their active and past booking reservations.
+    \item Update personal contact information.
+    \item Receive status updates when a provider confirms or modifies a reservation.
+\end{itemize}
+
+\begin{center}
+  \includegraphics[width=0.70\textwidth]{customer_portal.png}
+  \captionof{figure}{Customer Portal â€” Booking History Interface}
+  \label{fig:customer_portal}
+\end{center}
+
+% ----------------------------------------------------------
+\subsection{CRM Agent}
+% ----------------------------------------------------------
+
+\subsubsection{Automated Customer Follow-Up}
+
+The \textbf{CRM Agent} is a specialized AI agent running as a Supabase Edge Function. Its role is to automate the communication pipeline between providers and their customers, removing the manual overhead of sending follow-up emails and reminders.
+
+The CRM Agent handles the following automated workflows:
+
+\begin{itemize}
+    \item \textbf{Booking Confirmation:} Upon a provider confirming a reservation, the CRM Agent automatically dispatches a personalized confirmation email to the customer, including the travel details and contact information of the agency.
+    \item \textbf{Pre-Travel Reminder:} Seventy-two hours before the scheduled travel date, the agent sends a reminder email to the customer with preparation tips and agency contact details.
+    \item \textbf{Post-Travel Follow-Up:} After a booking is marked \texttt{completed}, the CRM Agent sends a thank-you message inviting the customer to leave a testimonial on the provider's website.
+    \item \textbf{Abandoned Inquiry Recovery:} If a \texttt{pending} booking remains unconfirmed for more than 48 hours, the agent notifies the provider and sends the customer a gentle reminder of their pending request.
+\end{itemize}
+
+\subsubsection{Sequence Diagram: CRM Agent Workflow}
+
+\begin{center}
+  \includegraphics[width=1\textwidth]{crm_sequence.png}
+  \captionof{figure}{CRM Agent â€” Automated Communication Sequence Diagram}
+  \label{fig:crm_sequence}
+\end{center}
+
+% ----------------------------------------------------------
+\subsection{Sprint 4 Use Case Diagram}
+% ----------------------------------------------------------
+
+\begin{center}
+  \includegraphics[width=0.55\textwidth]{sprint4_usecase.png}
+  \captionof{figure}{Sprint 4 â€” Booking \& CRM Use Case Diagram}
+  \label{fig:sprint4_usecase}
+\end{center}
+
+% ----------------------------------------------------------
+\phantomsection
+\subsection*{Conclusion}
+\addcontentsline{toc}{subsection}{Conclusion}
+% ----------------------------------------------------------
+
+Sprint 4 completed the Tripease platform's commercial engine. By delivering a full reservation lifecycle management system, customer-facing authentication on published websites, and an intelligent CRM Agent for automated communications, the platform now operates as a true end-to-end business tool for travel agencies. Providers can manage their entire customer relationship from first inquiry to post-travel follow-up without leaving the dashboard. Sprint 5 will finalize the platform by implementing the website publishing pipeline and the subdomain routing system, making every generated website publicly accessible on the internet.
+
+% ============================================================
+%  CHAPTER 7 â€” DIVIDER PAGE
+% ============================================================
+\newpage
+\thispagestyle{empty}
+
+\vspace*{\fill}
+\begin{center}
+  \rule{\linewidth}{1.5pt}\\[0.4cm]
+  {\Huge\bfseries Chapter 7}\\[0.4cm]
+  {\LARGE\scshape Sprint 5 : Publishing Pipeline \& Subdomain Routing}\\[0.4cm]
+  \rule{\linewidth}{1.5pt}
+\end{center}
+\vspace*{\fill}
+\newpage
+
+% ============================================================
+%  CHAPTER 7 CONTENT
+% ============================================================
+\setcounter{section}{6}
+\section{Sprint 5 : Publishing Pipeline \& Subdomain Routing}
+\markboth{Chapter 7 â€” Sprint 5 : Publishing Pipeline \& Subdomain Routing}{Chapter 7 â€” Sprint 5 : Publishing Pipeline \& Subdomain Routing}
+
+% ----------------------------------------------------------
+\phantomsection
+\subsection*{Introduction}
+\addcontentsline{toc}{subsection}{Introduction}
+% ----------------------------------------------------------
+
+This chapter presents Sprint 5, the final sprint of the Tripease development cycle. All previous sprints have built the internal machinery of the platform: authentication, AI generation, dashboard management, and booking operations. Sprint 5 completes the loop by delivering the \textbf{Publishing Pipeline} and \textbf{Subdomain Routing System} â€” the two interconnected mechanisms that transform a provider's private dashboard configuration into a live, publicly accessible website on the internet.
+
+% ----------------------------------------------------------
+\subsection{Objective}
+% ----------------------------------------------------------
+
+The objective of Sprint 5 is to build a seamless, production-grade deployment system that allows any provider to publish their website to a chosen subdomain (\texttt{subdomain.tabaani.com}) with a single action. The system must enforce subdomain uniqueness, validate the chosen name against a whitelist of reserved keywords, and immediately make the site accessible to the public upon confirmation. Furthermore, any subsequent changes made through the CMS or the Website Customizer must be reflected on the live website in real time, without requiring the provider to republish.
+
+% ----------------------------------------------------------
+\subsection{Publishing Workflow}
+% ----------------------------------------------------------
+
+\subsubsection{Step-by-Step Process}
+
+The publishing workflow is initiated when a provider clicks the \textit{Publish} button in the \textbf{PublishModal} component. The following sequence of operations is then executed:
+
+\begin{enumerate}
+    \item \textbf{Client-Side Validation:} The subdomain input is validated against the regular expression \texttt{/\^{}[a-z0-9-]+\$/} to ensure it contains only lowercase alphanumeric characters and hyphens. Reserved system keywords (e.g., \texttt{admin}, \texttt{api}, \texttt{www}) are rejected at this stage.
+    \item \textbf{Uniqueness Check:} A query is dispatched to the \texttt{provider\_profiles} table to verify that the desired subdomain is not already in use by another provider. If a conflict is detected, the user is informed and prompted to choose an alternative.
+    \item \textbf{Atomic Database Update:} Upon confirmation, a single \texttt{UPDATE} statement sets both the \texttt{subdomain} field and the \texttt{is\_published} flag to \texttt{true} in the provider's record. Row-Level Security ensures this operation is restricted to the authenticated provider's own row.
+    \item \textbf{State Refresh:} React Query invalidates the \texttt{provider\_profile} cache, triggering an immediate refetch and updating the dashboard UI to reflect the published state.
+    \item \textbf{Success Confirmation:} The provider receives a success notification displaying the live URL (\texttt{https://\{subdomain\}.tabaani.com}) along with a direct \textit{View Site} link.
+\end{enumerate}
+
+\begin{center}
+  \includegraphics[width=1\textwidth]{publish_modal.png}
+  \captionof{figure}{Publish Modal â€” Subdomain Selection Interface}
+  \label{fig:publish_modal}
+\end{center}
+
+\subsubsection{Error Handling Strategy}
+
+The publishing pipeline implements a layered error handling strategy to ensure a robust user experience:
+
+\begin{itemize}
+    \item \textbf{Subdomain Conflict:} The system suggests alternative names by appending numeric suffixes (e.g., \texttt{nile-travels-2}) when the requested subdomain is already taken.
+    \item \textbf{Network Failure:} React Query's built-in retry logic with exponential backoff automatically retries the operation up to three times, presenting stale UI data during the reconnection attempt.
+    \item \textbf{Permission Denial:} If a Row-Level Security policy violation is detected (e.g., an unauthorized request), a generic error message is shown to the user while the full error detail is logged server-side for auditing.
+\end{itemize}
+
+% ----------------------------------------------------------
+\subsection{Subdomain Routing System}
+% ----------------------------------------------------------
+
+\subsubsection{Dual-Mode Routing Architecture}
+
+The Tripease frontend implements a \textbf{dual-mode routing system} that distinguishes between two distinct contexts at application startup:
+
+\begin{itemize}
+    \item \textbf{Main Application} (\texttt{app.tabaani.com}): The primary domain serves the marketing landing page, the authentication flow, the onboarding wizard, and the provider dashboard.
+    \item \textbf{Subdomain Websites} (\texttt{*.tabaani.com}): Any request arriving on a subdomain â€” detected by parsing \texttt{window.location.hostname} â€” is intercepted and routed exclusively to the \texttt{PublicSiteViewer} component, which renders the appropriate provider's published template.
+\end{itemize}
+
+The subdomain detection logic checks whether the hostname contains more than two dot-separated segments and whether the first segment is not a reserved prefix such as \texttt{www} or \texttt{app}:
+
+\begin{center}
+\begin{tabular}{|l|l|}
+\hline
+\textbf{Hostname} & \textbf{Routing Decision} \\
+\hline
+\texttt{app.tabaani.com} & Main Application \\
+\texttt{nile-travels.tabaani.com} & PublicSiteViewer (subdomain: nile-travels) \\
+\texttt{www.tabaani.com} & Main Application (reserved) \\
+\texttt{localhost:8080} & Main Application (development) \\
+\hline
+\end{tabular}
+\captionof{table}{Subdomain Routing Decision Table}
+\label{tab:routing}
+\end{center}
+
+
+
+\subsubsection{Real-Time Dashboard-to-Live Site Synchronization}
+
+A critical requirement for a live CMS is that content edits made in the dashboard are immediately visible on the published website without requiring a manual republish. This is achieved through React Query's cache invalidation strategy. When a provider saves a new blog post or updates a destination, the relevant query keys are invalidated, which causes the \texttt{PublicSiteViewer} to refetch the updated content on its next render cycle. The result is a strong eventual consistency guarantee: CMS changes propagate to the live site in under one second.
+
+% ----------------------------------------------------------
+\subsection{Multi-Tenant Deployment Architecture}
+% ----------------------------------------------------------
+
+\subsubsection{Infrastructure Overview}
+
+The Tripease production environment is hosted on \textbf{Vercel} and backed by \textbf{Supabase}. A wildcard DNS record (\texttt{*.tabaani.com}) resolves all subdomain requests to Vercel's global CDN. Vercel's edge network serves the React Single Page Application bundle, and the \texttt{PublicSiteViewer} component handles the runtime resolution of the correct provider's content from the database.
+
+\begin{center}
+  \includegraphics[width=0.5\textwidth]{deployment_arch.png}
+  \captionof{figure}{Multi-Tenant Deployment Architecture}
+  \label{fig:deployment_arch}
+\end{center}
+
+\subsubsection{Data Consistency Guarantees}
+
+The publishing system provides the following consistency guarantees across different types of updates:
+
+\begin{center}
+\renewcommand{\arraystretch}{1.4}
+\small
+\begin{tabular}{|l|l|p{6.5cm}|}
+\hline
+\textbf{Update Type} & \textbf{Consistency} & \textbf{Implementation} \\
+\hline
+Subdomain change & Strong & UNIQUE constraint + atomic \texttt{UPDATE} \\
+Profile branding & Strong & Atomic row update, RLS enforced \\
+CMS content edits & Eventual ($<$1s) & DB update $\rightarrow$ Cache invalidation $\rightarrow$ Re-render \\
+Booking status & Strong & Transaction isolation, audit log \\
+\hline
+\end{tabular}
+\normalsize
+\captionof{table}{Data Consistency Guarantees by Update Type}
+\label{tab:consistency}
+\end{center}
+
+% ----------------------------------------------------------
+\subsection{Sprint 5 Use Case Diagram}
+% ----------------------------------------------------------
+
+\begin{center}
+  \includegraphics[width=1.0\textwidth]{sprint5_usecase.png}
+  \captionof{figure}{Sprint 5 â€” Publishing \& Subdomain Routing Use Case Diagram}
+  \label{fig:sprint5_usecase}
+\end{center}
+
+% ----------------------------------------------------------
+\phantomsection
+\subsection*{Conclusion}
+\addcontentsline{toc}{subsection}{Conclusion}
+% ----------------------------------------------------------
+
+Sprint 5 marks the culmination of the core Tripease development cycle. By delivering a robust, production-grade publishing pipeline and a multi-tenant subdomain routing system, the platform fulfills its core promise: enabling a travel or event business to go from initial configuration to a live, publicly accessible professional website in a matter of minutes. The combination of atomic database transactions, Row-Level Security enforcement, Vercel CDN delivery, and real-time CMS synchronization ensures that the published websites are both reliable and instantly up to date. Sprint 6 will complete the Tripease ecosystem by delivering the Master Administration Console, providing global oversight and governance of the entire multi-tenant platform.
+
+% ============================================================
+%  CHAPTER 8 â€” DIVIDER PAGE
+% ============================================================
+\newpage
+\thispagestyle{empty}
+
+\vspace*{\fill}
+\begin{center}
+  \rule{\linewidth}{1.5pt}\\[0.4cm]
+  {\Huge\bfseries Chapter 8}\\[0.4cm]
+  {\LARGE\scshape Sprint 6 : Master Admin Console \& Monitoring}\\[0.4cm]
+  \rule{\linewidth}{1.5pt}
+\end{center}
+\vspace*{\fill}
+\newpage
+
+% ============================================================
+%  CHAPTER 8 CONTENT
+% ============================================================
+\setcounter{section}{7}
+\section{Sprint 6 : Master Admin Console \& Monitoring}
+\markboth{Chapter 8 â€” Sprint 6 : Master Admin Console \& Monitoring}{Chapter 8 â€” Sprint 6 : Master Admin Console \& Monitoring}
+
+% ----------------------------------------------------------
+\phantomsection
+\subsection*{Introduction}
+\addcontentsline{toc}{subsection}{Introduction}
+% ----------------------------------------------------------
+
+This chapter presents Sprint 6, the final sprint of the Tripease development cycle, which focuses on the delivery of the \textbf{Master Administration Console}. While all previous sprints have built and refined the provider-facing features of the platform, this sprint completes the ecosystem by providing a privileged, dedicated environment for platform operators to oversee, govern, and manage the entire Tripease infrastructure from a single, unified interface. The console is accessible exclusively via a dedicated domain (\texttt{master.tabaani.com}) and is protected by a strict role-based authentication mechanism that keeps it entirely isolated from the provider-facing application.
+
+% ----------------------------------------------------------
+\subsection{Objective}
+% ----------------------------------------------------------
+
+The objectives of Sprint 6 are aligned with User Stories 6.1 and 6.2 from the product backlog. The primary goal is to provide the Master Administrator with the ability to monitor all providers, bookings, and published websites across the entire platform in real time. The secondary goal is to equip the administrator with the tools needed to manage provider subscription plans, modify permissions, perform global CRUD operations on any provider's profile, and configure platform-wide security defaults. Together, these capabilities give Tabaani Co the operational leverage required to manage the platform at scale as the provider base grows.
+
+% ----------------------------------------------------------
+\subsection{Admin Console Architecture}
+% ----------------------------------------------------------
+
+\subsubsection{Isolation by Design}
+
+The Master Admin Console is architecturally isolated from the main Tripease provider application. Rather than being embedded as a privileged section of the main dashboard, it is a completely independent deployment target served under \texttt{master.tabaani.com}. This isolation is intentional and serves two critical purposes: it eliminates any attack surface that could arise from shared routing logic, and it ensures that even a complete compromise of the provider-facing application cannot grant unauthorized access to administrative capabilities.
+
+\begin{center}
+  \includegraphics[width=0.85\textwidth]{tripease_arch.png}
+  \captionof{figure}{Tripease Platform Architecture â€” Master Admin Console Positioning}
+  \label{fig:admin_platform_arch}
+\end{center}
+
+\subsubsection{Module Organization}
+
+The console is organized into five specialized supervision modules, each corresponding to a distinct domain of platform governance:
+
+\begin{itemize}
+    \item \textbf{ProvidersPage:} A global registry of all registered travel agency accounts. The administrator can view, edit, verify, suspend, or permanently delete any provider profile from this interface.
+    \item \textbf{ProjectsPage:} A cross-tenant inventory of all listings and travel packages published across all providers. This module enables the administrator to identify abusive content or perform targeted data interventions.
+    \item \textbf{BookingsPage:} A real-time feed of all booking transactions occurring across every published website on the platform, aggregated into a unified, searchable table.
+    \item \textbf{PublishedSitesPage:} A live directory of all active subdomains, their associated providers, and their current publication status. This module allows the administrator to instantly verify which websites are live and to take them offline if necessary.
+    \item \textbf{Global Settings:} A configuration panel for managing platform-wide defaults, including subscription tier definitions, reserved subdomain keywords, and security policies.
+\end{itemize}
+
+% ----------------------------------------------------------
+\subsection{Implementation Details}
+% ----------------------------------------------------------
+
+\subsubsection{Admin Authentication Portal}
+
+Access to the Master Admin Console is gated by a dedicated authentication flow implemented in \texttt{AdminAuthPage.tsx}. Unlike the provider authentication flow, the admin portal does not offer registration. Only accounts pre-provisioned by Tabaani Co and assigned the \texttt{admin} role in their \texttt{raw\_app\_meta\_data} JWT claims can successfully authenticate.
+
+Upon submitting their credentials, the authentication service validates the user's identity against Supabase Auth and immediately evaluates their JWT for the presence of the \texttt{admin} role claim. If the claim is absent, the session is terminated and the user is redirected back to the login portal with a generic access-denied message. This server-side gate prevents any client-side manipulation from elevating a non-admin account.
+
+\begin{center}
+  \includegraphics[width=0.70\textwidth]{admin_auth_portal.png}
+  \captionof{figure}{Master Admin Console â€” Authentication Portal}
+  \label{fig:admin_auth_portal}
+\end{center}
+
+\subsubsection{Provider Management Module}
+
+The \textbf{ProvidersPage} is the most frequently used module of the administration console. It presents a paginated, filterable table of all provider profiles stored in the \texttt{provider\_profiles} table. Each row exposes the provider's business name, email address, selected template type, subscription tier, current publication status, and the date of their last activity.
+
+The administrator can perform the following operations directly from this view:
+
+\begin{itemize}
+    \item \textbf{View:} Inspect the full profile record, including all CMS content, listings, and bookings associated with the provider.
+    \item \textbf{Edit:} Modify any field in the provider's profile, including upgrading or downgrading their subscription plan, correcting subdomain entries, or updating contact information.
+    \item \textbf{Verify:} Toggle a \texttt{is\_verified} flag on the provider's account, which may unlock additional platform features or increase their visibility.
+    \item \textbf{Suspend / Delete:} Temporarily deactivate a provider's account, removing their website from public access, or permanently delete the record along with all associated data via a cascaded database deletion.
+\end{itemize}
+
+These operations are executed through secure Remote Procedure Calls (RPCs) that run in the Supabase backend under a service role context, bypassing standard Row-Level Security policies in a controlled and audited manner.
+
+\begin{center}
+  \includegraphics[width=0.90\textwidth]{admin_providers_page.png}
+  \captionof{figure}{Admin Console â€” Provider Management Interface}
+  \label{fig:admin_providers_page}
+\end{center}
+
+\subsubsection{Global Booking Monitor}
+
+The \textbf{BookingsPage} aggregates reservation records from all providers into a single unified view. This cross-tenant query is only possible through the \texttt{is\_admin()} RPC function, which elevates the query privileges beyond the standard RLS restrictions that limit provider access to their own data.
+
+The booking monitor displays the following information for each reservation: the booking identifier, the customer's contact details, the associated provider and listing, the current status (\texttt{pending}, \texttt{confirmed}, \texttt{cancelled}, or \texttt{completed}), the travel date, and the total transaction value. The administrator can apply filters by provider, status, or date range to focus on specific segments of platform activity.
+
+This module is particularly valuable for detecting anomalous patterns â€” such as an unusual spike in \texttt{pending} bookings for a specific provider â€” which could indicate a technical issue in the CRM pipeline or a provider account that requires intervention.
+
+\begin{center}
+  \includegraphics[width=0.90\textwidth]{admin_bookings_monitor.png}
+  \captionof{figure}{Admin Console â€” Global Booking Monitor}
+  \label{fig:admin_bookings_monitor}
+\end{center}
+
+\subsubsection{Live Published Sites Directory}
+
+The \textbf{PublishedSitesPage} provides a real-time inventory of every website currently live on the \texttt{tabaani.com} wildcard domain. Each entry displays the active subdomain URL, the owning provider's name, the template type in use, and the date of the most recent publication event.
+
+From this module, the administrator can navigate directly to any published website for visual inspection, or force-unpublish a site in cases of policy violation. The underlying database query selects all records from \texttt{provider\_profiles} where \texttt{is\_published = true}, filtered through the admin's elevated service-role context. The results are sorted by publication date to give immediate visibility to the most recently launched sites.
+
+\begin{center}
+  \includegraphics[width=0.90\textwidth]{admin_published_sites.png}
+  \captionof{figure}{Admin Console â€” Live Published Sites Directory}
+  \label{fig:admin_published_sites}
+\end{center}
+
+% ----------------------------------------------------------
+\subsection{Security \& Role-Based Access Control}
+% ----------------------------------------------------------
+
+\subsubsection{Server-Side Role Enforcement}
+
+The security model of the Master Admin Console rests on two complementary layers. The first is the \texttt{is\_admin()} PostgreSQL function, which reads the \texttt{admin} claim directly from the requesting user's JWT and returns a boolean result. This function is invoked as a guard condition in every RPC that grants elevated privileges:
+
+\begin{center}
+\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{|l|l|l|}
+\hline
+\textbf{Operation} & \textbf{RPC Function} & \textbf{Guard Condition} \\
+\hline
+Read all providers & \texttt{get\_all\_providers()} & \texttt{is\_admin() = true} \\
+Delete provider & \texttt{admin\_delete\_provider(id)} & \texttt{is\_admin() = true} \\
+Read all bookings & \texttt{get\_all\_bookings()} & \texttt{is\_admin() = true} \\
+Modify subscription & \texttt{set\_provider\_plan(id, plan)} & \texttt{is\_admin() = true} \\
+Force unpublish & \texttt{admin\_unpublish\_site(id)} & \texttt{is\_admin() = true} \\
+\hline
+\end{tabular}
+\captionof{table}{Admin RPC Functions and Their Guard Conditions}
+\label{tab:admin_rpcs}
+\end{center}
+
+The second layer is the \texttt{admin\_users} table, which acts as an explicit allowlist. Even if a JWT claim were forged, the backend cross-references the requesting user's identifier against this table before executing any privileged operation. This dual-guard approach ensures that no single point of failure can grant unauthorized administrative access.
+
+\subsubsection{Audit Logging}
+
+All write operations performed through the Admin Console are captured in a dedicated \texttt{admin\_audit\_log} table. Each log entry records the administrator's user identifier, the type of operation performed, the target record's identifier, a before-and-after snapshot of modified fields, and an immutable \texttt{performed\_at} timestamp. This audit trail provides full accountability for all platform governance actions and serves as the primary mechanism for detecting and investigating any unauthorized or erroneous administrative activity.
+
+% ----------------------------------------------------------
+\subsection{Platform Monitoring \& Observability}
+% ----------------------------------------------------------
+
+\subsubsection{Key Performance Indicators}
+
+The Admin Console surfaces a set of platform-wide Key Performance Indicators (KPIs) on its main dashboard view. These metrics are computed in real time from aggregate database queries and provide the administrator with an immediate snapshot of the platform's health:
+
+\begin{itemize}
+    \item \textbf{Total Registered Providers:} The cumulative count of all provider accounts, segmented by subscription tier.
+    \item \textbf{Active Published Sites:} The number of websites currently live and publicly accessible.
+    \item \textbf{Platform Booking Volume:} The total number of reservations submitted across all providers in the current calendar month, broken down by status.
+    \item \textbf{New Provider Registrations:} A time-series count of new provider sign-ups over the past 30 days, displayed as a trend chart to identify growth patterns.
+    \item \textbf{AI Generation Success Rate:} The percentage of onboarding completions where the AI content generation pipeline successfully produced all required assets, drawn from Edge Function execution logs.
+\end{itemize}
+
+\subsubsection{Error Tracking \& Alerting}
+
+The platform integrates with Sentry for real-time error capture across both the provider-facing application and the admin console. Critical errors â€” such as a failed Edge Function execution or an RLS policy violation â€” generate immediate notifications delivered to the administrator's configured alert channel. This proactive monitoring strategy ensures that platform-wide incidents are detected and addressed before they impact the provider experience.
+
+% ----------------------------------------------------------
+\subsection{Sprint 6 Use Case Diagram}
+% ----------------------------------------------------------
+
+The use case diagram below captures the full scope of interactions between the Master Administrator actor and the administration console delivered during this sprint.
+
+\begin{center}
+  \includegraphics[width=1.0\textwidth]{sprint6_usecase.png}
+  \captionof{figure}{Sprint 6 â€” Master Admin Console Use Case Diagram}
+  \label{fig:sprint6_usecase}
+\end{center}
+
+% ----------------------------------------------------------
+\phantomsection
+\subsection*{Conclusion}
+\addcontentsline{toc}{subsection}{Conclusion}
+% ----------------------------------------------------------
+
+Sprint 6 completes the Tripease platform by delivering the operational governance layer that underpins the entire multi-tenant ecosystem. By implementing a fully isolated Master Administration Console with secure role-based access control, comprehensive provider management capabilities, a cross-tenant booking monitor, a live published sites directory, and real-time KPI tracking, this sprint transforms Tripease from a product used by individual travel agencies into a fully governable SaaS platform capable of scaling to hundreds of concurrent providers. The dual security model â€” combining JWT role claims with an explicit admin allowlist and server-side RPC guards â€” ensures that the elevated privileges of the admin role are never accessible through client-side manipulation. With Sprint 6 complete, the full Tripease development cycle is finished.
+
+
+
+\end{document}
