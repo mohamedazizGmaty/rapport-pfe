@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.6.5)  5 JUN 2026 17:16
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.6.5)  6 JUN 2026 11:58
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -796,7 +796,7 @@ Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
 \Gm@dimlist=\toks41
 
 (C:\Users\azeez\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.cfg))
-LaTeX Font Info:    Trying to load font information for T1+lmr on input line 44
+LaTeX Font Info:    Trying to load font information for T1+lmr on input line 43
 .
 (C:\Users\azeez\AppData\Local\Programs\MiKTeX\tex/latex/lm\t1lmr.fd
 File: t1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
@@ -804,24 +804,24 @@ File: t1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 (main_3.aux)
 \openout1 = `main_3.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 44.
-LaTeX Font Info:    ... okay on input line 44.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 44.
-LaTeX Font Info:    ... okay on input line 44.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 44.
-LaTeX Font Info:    ... okay on input line 44.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 44.
-LaTeX Font Info:    ... okay on input line 44.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 44.
-LaTeX Font Info:    ... okay on input line 44.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 44.
-LaTeX Font Info:    ... okay on input line 44.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 44.
-LaTeX Font Info:    ... okay on input line 44.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 44.
-LaTeX Font Info:    ... okay on input line 44.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 44.
-LaTeX Font Info:    ... okay on input line 44.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 43.
+LaTeX Font Info:    ... okay on input line 43.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 43.
+LaTeX Font Info:    ... okay on input line 43.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 43.
+LaTeX Font Info:    ... okay on input line 43.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 43.
+LaTeX Font Info:    ... okay on input line 43.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 43.
+LaTeX Font Info:    ... okay on input line 43.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 43.
+LaTeX Font Info:    ... okay on input line 43.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 43.
+LaTeX Font Info:    ... okay on input line 43.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 43.
+LaTeX Font Info:    ... okay on input line 43.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 43.
+LaTeX Font Info:    ... okay on input line 43.
 Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: hyperref package is loaded.
 Package caption Info: End \AtBeginDocument code.
@@ -851,7 +851,7 @@ Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
 fg
 File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
 ))
-Package hyperref Info: Link coloring OFF on input line 44.
+Package hyperref Info: Link coloring OFF on input line 43.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
@@ -887,301 +887,338 @@ Package hyperref Info: Link coloring OFF on input line 44.
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-Package hyperref Info: Option `pageanchor' set `false' on input line 50.
+Package hyperref Info: Option `pageanchor' set `false' on input line 49.
 <./images/banner.png, id=6, 846.16125pt x 239.89626pt>
 File: ./images/banner.png Graphic file (type png)
 <use ./images/banner.png>
-Package pdftex.def Info: ./images/banner.png  used on input line 54.
+Package pdftex.def Info: ./images/banner.png  used on input line 53.
 (pdftex.def)             Requested size: 409.71692pt x 116.15918pt.
 LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 6
-8.
+7.
 (C:\Users\azeez\AppData\Local\Programs\MiKTeX\tex/latex/lm\ot1lmr.fd
 File: ot1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    Trying to load font information for OML+lmm on input line 6
-8.
+7.
 
 (C:\Users\azeez\AppData\Local\Programs\MiKTeX\tex/latex/lm\omllmm.fd
 File: omllmm.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    Trying to load font information for OMS+lmsy on input line 
-68.
+67.
 
 (C:\Users\azeez\AppData\Local\Programs\MiKTeX\tex/latex/lm\omslmsy.fd
 File: omslmsy.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    Trying to load font information for OMX+lmex on input line 
-68.
+67.
 
 (C:\Users\azeez\AppData\Local\Programs\MiKTeX\tex/latex/lm\omxlmex.fd
 File: omxlmex.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <12> on input line 68.
+(Font)              <12> on input line 67.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <8> on input line 68.
+(Font)              <8> on input line 67.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <6> on input line 68.
+(Font)              <6> on input line 67.
  [1
 
 {C:/Users/azeez/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/azee
 z/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-ec.enc} <./images/banner.
 png>]
-Package hyperref Info: Option `pageanchor' set `true' on input line 81.
+Package hyperref Info: Option `pageanchor' set `true' on input line 80.
 
-(main_3.toc [1] [2] [3])
+Underfull \hbox (badness 10000) in paragraph at lines 93--94
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 95--96
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 97--98
+
+ []
+
+[1]
+Underfull \hbox (badness 10000) in paragraph at lines 119--120
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 121--122
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 123--124
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 125--126
+
+ []
+
+[2] (main_3.toc [3] [4] [5])
 \tf@toc=\write4
 \openout4 = `main_3.toc'.
 
- [4] (main_3.lof
-LaTeX Font Info:    Trying to load font information for TS1+lmr on input line 2
-.
-
-(C:\Users\azeez\AppData\Local\Programs\MiKTeX\tex/latex/lm\ts1lmr.fd
-File: ts1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
-))
+ [6] (main_3.lof)
 \tf@lof=\write5
 \openout5 = `main_3.lof'.
 
- [5{C:/Users/azeez/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-ts1.enc}
-]
-[6]
-<./images/logo.PNG, id=344, 257.96375pt x 239.89626pt>
+ [7] (main_3.lot)
+\tf@lot=\write6
+\openout6 = `main_3.lot'.
+
+ [8] [9]
+<./images/logo.PNG, id=370, 257.96375pt x 239.89626pt>
 File: ./images/logo.PNG Graphic file (type png)
 <use ./images/logo.PNG>
-Package pdftex.def Info: ./images/logo.PNG  used on input line 135.
+Package pdftex.def Info: ./images/logo.PNG  used on input line 188.
 (pdftex.def)             Requested size: 100.15425pt x 93.1382pt.
- [7 <./images/logo.PNG>]
-<./images/wix.png, id=352, 1791.69376pt x 798.985pt>
+ [10 <./images/logo.PNG>]
+<./images/wix.png, id=376, 1791.69376pt x 798.985pt>
 File: ./images/wix.png Graphic file (type png)
 <use ./images/wix.png>
-Package pdftex.def Info: ./images/wix.png  used on input line 159.
+Package pdftex.def Info: ./images/wix.png  used on input line 212.
 (pdftex.def)             Requested size: 295.90588pt x 131.94875pt.
-<./images/octasoft.png, id=353, 506.89375pt x 506.89375pt>
+<./images/octasoft.png, id=377, 506.89375pt x 506.89375pt>
 File: ./images/octasoft.png Graphic file (type png)
 <use ./images/octasoft.png>
-Package pdftex.def Info: ./images/octasoft.png  used on input line 169.
+Package pdftex.def Info: ./images/octasoft.png  used on input line 222.
 (pdftex.def)             Requested size: 182.09486pt x 182.09488pt.
- [8 <./images/wix.png>] [9 <./images/octasoft.png>]
-<./images/scrum_diagram.png, id=365, 1216.545pt x 912.40875pt>
+ [11 <./images/wix.png>] [12 <./images/octasoft.png>]
+<./images/scrum_diagram.png, id=389, 1216.545pt x 912.40875pt>
 File: ./images/scrum_diagram.png Graphic file (type png)
 <use ./images/scrum_diagram.png>
-Package pdftex.def Info: ./images/scrum_diagram.png  used on input line 197.
+Package pdftex.def Info: ./images/scrum_diagram.png  used on input line 250.
 (pdftex.def)             Requested size: 364.19667pt x 273.14pt.
+ [13 <./images/scrum_diagram.png>] [14]
+LaTeX Font Info:    Trying to load font information for TS1+lmr on input line 3
+06.
 
-[10 <./images/scrum_diagram.png>] [11]
-LaTeX Font Info:    Trying to load font information for T1+lmtt on input line 2
-59.
+(C:\Users\azeez\AppData\Local\Programs\MiKTeX\tex/latex/lm\ts1lmr.fd
+File: ts1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+)
+LaTeX Font Info:    Trying to load font information for T1+lmtt on input line 3
+12.
 
 (C:\Users\azeez\AppData\Local\Programs\MiKTeX\tex/latex/lm\t1lmtt.fd
 File: t1lmtt.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
-) [12]
-[13] [14] [15]
-<./images/UseCase.png, id=394, 870.25125pt x 797.98125pt>
+) [15{C:/Users/azeez/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-ts1.en
+c}]
+[16] [17] [18]
+<./images/UseCase.png, id=418, 870.25125pt x 797.98125pt>
 File: ./images/UseCase.png Graphic file (type png)
 <use ./images/UseCase.png>
-Package pdftex.def Info: ./images/UseCase.png  used on input line 381.
+Package pdftex.def Info: ./images/UseCase.png  used on input line 434.
 (pdftex.def)             Requested size: 432.48051pt x 396.57875pt.
- [16 <./images/UseCase.png>]
-<./images/Class_Diagram.png, id=400, 1744.5175pt x 1004.75375pt>
+ [19 <./images/UseCase.png>]
+<./images/Class_Diagram.png, id=424, 1744.5175pt x 1004.75375pt>
 File: ./images/Class_Diagram.png Graphic file (type png)
 <use ./images/Class_Diagram.png>
-Package pdftex.def Info: ./images/Class_Diagram.png  used on input line 392.
+Package pdftex.def Info: ./images/Class_Diagram.png  used on input line 445.
 (pdftex.def)             Requested size: 432.48051pt x 249.08743pt.
- [17 <./images/Class_Diagram.png (PNG copy)>]
-Underfull \hbox (badness 1881) in paragraph at lines 458--459
+ [20 <./images/Class_Diagram.png (PNG copy)>]
+Underfull \hbox (badness 1881) in paragraph at lines 511--512
 []\T1/lmr/m/n/12 Internationalization frame-work sup-port-ing En-
  []
 
-[18]
-Underfull \hbox (badness 2591) in paragraph at lines 478--479
+[21]
+Underfull \hbox (badness 2591) in paragraph at lines 531--532
 []\T1/lmr/m/n/12 CI/CD plat-form pro-vid-ing au-to-matic de-ploy-
  []
 
-<./images/architecture.png, id=412, 246.6816pt x 230.3004pt>
+<./images/architecture.png, id=433, 246.6816pt x 230.3004pt>
 File: ./images/architecture.png Graphic file (type png)
 <use ./images/architecture.png>
-Package pdftex.def Info: ./images/architecture.png  used on input line 500.
+Package pdftex.def Info: ./images/architecture.png  used on input line 553.
 (pdftex.def)             Requested size: 318.66948pt x 297.53503pt.
-[19] [20 <./images/architecture.png>] [21] [22]
-<./images/provider_auth.png, id=431, 1445.4pt x 813.0375pt>
+[22] [23 <./images/architecture.png>] [24] [25]
+<./images/provider_auth.png, id=452, 1445.4pt x 813.0375pt>
 File: ./images/provider_auth.png Graphic file (type png)
 <use ./images/provider_auth.png>
-Package pdftex.def Info: ./images/provider_auth.png  used on input line 586.
+Package pdftex.def Info: ./images/provider_auth.png  used on input line 639.
 (pdftex.def)             Requested size: 318.66948pt x 179.25339pt.
-<./images/customer_auth.png, id=432, 1445.4pt x 813.0375pt>
+<./images/customer_auth.png, id=453, 1445.4pt x 813.0375pt>
 File: ./images/customer_auth.png Graphic file (type png)
 <use ./images/customer_auth.png>
-Package pdftex.def Info: ./images/customer_auth.png  used on input line 596.
+Package pdftex.def Info: ./images/customer_auth.png  used on input line 649.
 (pdftex.def)             Requested size: 318.66948pt x 179.25339pt.
- [23 <./images/provider_auth.png> <./images/customer_auth.png>]
-<./images/admin_auth.png, id=439, 1445.4pt x 813.0375pt>
+ [26 <./images/provider_auth.png> <./images/customer_auth.png>]
+<./images/admin_auth.png, id=460, 1445.4pt x 813.0375pt>
 File: ./images/admin_auth.png Graphic file (type png)
 <use ./images/admin_auth.png>
-Package pdftex.def Info: ./images/admin_auth.png  used on input line 606.
+Package pdftex.def Info: ./images/admin_auth.png  used on input line 659.
 (pdftex.def)             Requested size: 318.66948pt x 179.25339pt.
-<./images/rbac_flow.png, id=440, 1159.33125pt x 611.28375pt>
+<./images/rbac_flow.png, id=461, 1159.33125pt x 611.28375pt>
 File: ./images/rbac_flow.png Graphic file (type png)
 <use ./images/rbac_flow.png>
-Package pdftex.def Info: ./images/rbac_flow.png  used on input line 618.
+Package pdftex.def Info: ./images/rbac_flow.png  used on input line 671.
 (pdftex.def)             Requested size: 364.19667pt x 192.03307pt.
- [24 <./images/admin_auth.png> <./images/rbac_flow.png>] [25] [26]
-<./images/onboarding_wizard.png, id=459, 1445.4pt x 813.0375pt>
+ [27 <./images/admin_auth.png> <./images/rbac_flow.png>] [28] [29]
+<./images/onboarding_wizard.png, id=479, 1445.4pt x 813.0375pt>
 File: ./images/onboarding_wizard.png Graphic file (type png)
 <use ./images/onboarding_wizard.png>
-Package pdftex.def Info: ./images/onboarding_wizard.png  used on input line 692
+Package pdftex.def Info: ./images/onboarding_wizard.png  used on input line 745
 .
 (pdftex.def)             Requested size: 364.19667pt x 204.85924pt.
- [27]
-<./images/ai_agents_pipeline.png, id=464, 1252.68pt x 452.4403pt>
+ [30]
+<./images/ai_agents_pipeline.png, id=485, 1252.68pt x 452.4403pt>
 File: ./images/ai_agents_pipeline.png Graphic file (type png)
 <use ./images/ai_agents_pipeline.png>
-Package pdftex.def Info: ./images/ai_agents_pipeline.png  used on input line 71
-7.
+Package pdftex.def Info: ./images/ai_agents_pipeline.png  used on input line 77
+0.
 (pdftex.def)             Requested size: 364.19667pt x 131.5357pt.
- [28 <./images/onboarding_wizard.png>] [29 <./images/ai_agents_pipeline.png>] [
-30] [31]
-<./images/dashboard_overview.png, id=484, 1445.4pt x 813.0375pt>
+ [31 <./images/onboarding_wizard.png>] [32 <./images/ai_agents_pipeline.png>] [
+33] [34]
+<./images/dashboard_overview.png, id=504, 1445.4pt x 813.0375pt>
 File: ./images/dashboard_overview.png Graphic file (type png)
 <use ./images/dashboard_overview.png>
-Package pdftex.def Info: ./images/dashboard_overview.png  used on input line 80
-4.
+Package pdftex.def Info: ./images/dashboard_overview.png  used on input line 85
+7.
 (pdftex.def)             Requested size: 409.71692pt x 230.46509pt.
-<./images/website_customizer.png, id=485, 1445.4pt x 813.0375pt>
+<./images/website_customizer.png, id=505, 1445.4pt x 813.0375pt>
 File: ./images/website_customizer.png Graphic file (type png)
 <use ./images/website_customizer.png>
-Package pdftex.def Info: ./images/website_customizer.png  used on input line 82
-4.
+Package pdftex.def Info: ./images/website_customizer.png  used on input line 87
+7.
 (pdftex.def)             Requested size: 386.96027pt x 217.66217pt.
- [32 <./images/dashboard_overview.png>] [33 <./images/website_customizer.png>]
-<./images/cms_interface.png, id=496, 1445.4pt x 813.0375pt>
+ [35 <./images/dashboard_overview.png>] [36 <./images/website_customizer.png>]
+<./images/cms_interface.png, id=517, 1445.4pt x 813.0375pt>
 File: ./images/cms_interface.png Graphic file (type png)
 <use ./images/cms_interface.png>
-Package pdftex.def Info: ./images/cms_interface.png  used on input line 854.
+Package pdftex.def Info: ./images/cms_interface.png  used on input line 907.
 (pdftex.def)             Requested size: 386.96027pt x 217.66217pt.
- [34 <./images/cms_interface.png>]
-<./images/sprint3_usecase.png, id=502, 1438.6247pt x 379.4175pt>
+ [37 <./images/cms_interface.png>]
+<./images/sprint3_usecase.png, id=523, 1438.6247pt x 379.4175pt>
 File: ./images/sprint3_usecase.png Graphic file (type png)
 <use ./images/sprint3_usecase.png>
-Package pdftex.def Info: ./images/sprint3_usecase.png  used on input line 878.
+Package pdftex.def Info: ./images/sprint3_usecase.png  used on input line 931.
 (pdftex.def)             Requested size: 432.48051pt x 114.0577pt.
- [35 <./images/sprint3_usecase.png>] [36] [37]
-<./images/booking_manager.png, id=517, 1445.4pt x 813.0375pt>
+ [38 <./images/sprint3_usecase.png>] [39] [40]
+<./images/booking_manager.png, id=537, 1445.4pt x 813.0375pt>
 File: ./images/booking_manager.png Graphic file (type png)
 <use ./images/booking_manager.png>
-Package pdftex.def Info: ./images/booking_manager.png  used on input line 952.
+Package pdftex.def Info: ./images/booking_manager.png  used on input line 1005.
+
 (pdftex.def)             Requested size: 455.24411pt x 256.07095pt.
- [38 <./images/booking_manager.png>]
-<./images/booking_analytics.png, id=523, 1445.4pt x 813.0375pt>
+ [41 <./images/booking_manager.png>]
+<./images/booking_analytics.png, id=543, 1445.4pt x 813.0375pt>
 File: ./images/booking_analytics.png Graphic file (type png)
 <use ./images/booking_analytics.png>
-Package pdftex.def Info: ./images/booking_analytics.png  used on input line 976
-.
+Package pdftex.def Info: ./images/booking_analytics.png  used on input line 102
+9.
 (pdftex.def)             Requested size: 455.24411pt x 256.07095pt.
- [39 <./images/booking_analytics.png>]
-<./images/customer_portal.png, id=529, 1.00375pt x 1.00375pt>
+ [42 <./images/booking_analytics.png>]
+<./images/customer_portal.png, id=550, 1445.4pt x 813.0375pt>
 File: ./images/customer_portal.png Graphic file (type png)
 <use ./images/customer_portal.png>
-Package pdftex.def Info: ./images/customer_portal.png  used on input line 1002.
+Package pdftex.def Info: ./images/customer_portal.png  used on input line 1055.
 
-(pdftex.def)             Requested size: 318.66948pt x 319.8608pt.
- [40 <./images/customer_portal.png>]
-<./images/crm_sequence.png, id=535, 1005.00468pt x 638.385pt>
+(pdftex.def)             Requested size: 318.66948pt x 179.25339pt.
+<./images/crm_sequence.png, id=551, 1005.00468pt x 638.385pt>
 File: ./images/crm_sequence.png Graphic file (type png)
 <use ./images/crm_sequence.png>
-Package pdftex.def Info: ./images/crm_sequence.png  used on input line 1027.
+Package pdftex.def Info: ./images/crm_sequence.png  used on input line 1080.
 (pdftex.def)             Requested size: 455.24411pt x 289.17007pt.
-<./images/sprint4_usecase.png, id=536, 534.99875pt x 1004.75375pt>
+ [43 <./images/customer_portal.png>]
+<./images/sprint4_usecase.png, id=557, 534.99875pt x 1004.75375pt>
 File: ./images/sprint4_usecase.png Graphic file (type png)
 <use ./images/sprint4_usecase.png>
-Package pdftex.def Info: ./images/sprint4_usecase.png  used on input line 1037.
+Package pdftex.def Info: ./images/sprint4_usecase.png  used on input line 1090.
 
 (pdftex.def)             Requested size: 250.38564pt x 470.24127pt.
- [41 <./images/crm_sequence.png>] [42 <./images/sprint4_usecase.png>] [43]
-Underfull \hbox (badness 1590) in paragraph at lines 1085--1086
+ [44 <./images/crm_sequence.png>] [45 <./images/sprint4_usecase.png>] [46]
+Underfull \hbox (badness 1590) in paragraph at lines 1138--1139
 \T1/lmr/m/n/12 The ob-jec-tive of Sprint 5 is to build a seam-less, production-
 grade de-ploy-ment
  []
 
-<./images/publish_modal.png, id=552, 1445.4pt x 813.0375pt>
+<./images/publish_modal.png, id=572, 1445.4pt x 813.0375pt>
 File: ./images/publish_modal.png Graphic file (type png)
 <use ./images/publish_modal.png>
-Package pdftex.def Info: ./images/publish_modal.png  used on input line 1104.
+Package pdftex.def Info: ./images/publish_modal.png  used on input line 1157.
 (pdftex.def)             Requested size: 455.24411pt x 256.07095pt.
-[44] [45 <./images/publish_modal.png>]
-<./images/deployment_arch.png, id=567, 2625.81pt x 7235.03pt>
+[47] [48 <./images/publish_modal.png>]
+<./images/deployment_arch.png, id=588, 2625.81pt x 7235.03pt>
 File: ./images/deployment_arch.png Graphic file (type png)
 <use ./images/deployment_arch.png>
-Package pdftex.def Info: ./images/deployment_arch.png  used on input line 1164.
+Package pdftex.def Info: ./images/deployment_arch.png  used on input line 1217.
 
 (pdftex.def)             Requested size: 227.62206pt x 627.16835pt.
- [46] [47 <./images/deployment_arch.png>]
+ [49] [50 <./images/deployment_arch.png>]
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <10.95> on input line 1176.
-<./images/sprint5_usecase.png, id=578, 8222.72pt x 1962.33125pt>
+(Font)              <10.95> on input line 1229.
+<./images/sprint5_usecase.png, id=598, 8222.72pt x 1962.33125pt>
 File: ./images/sprint5_usecase.png Graphic file (type png)
 <use ./images/sprint5_usecase.png>
-Package pdftex.def Info: ./images/sprint5_usecase.png  used on input line 1196.
+Package pdftex.def Info: ./images/sprint5_usecase.png  used on input line 1249.
 
 (pdftex.def)             Requested size: 455.24411pt x 108.6322pt.
-[48{C:/Users/azeez/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathit.e
+[51{C:/Users/azeez/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathit.e
 nc}{C:/Users/azeez/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathsy.e
-nc} <./images/sprint5_usecase.png>] [49]
-<./images/tripease_arch.png, id=594, 1.00375pt x 1.00375pt>
-File: ./images/tripease_arch.png Graphic file (type png)
-<use ./images/tripease_arch.png>
-Package pdftex.def Info: ./images/tripease_arch.png  used on input line 1255.
-(pdftex.def)             Requested size: 386.96027pt x 388.40688pt.
- [50] [51 <./images/tripease_arch.png>]
-<./images/admin_auth_portal.png, id=604, 1.00375pt x 1.00375pt>
+nc} <./images/sprint5_usecase.png>] [52]
+<./images/tripease_arch_adminb.png, id=612, 6216.22375pt x 3695.8075pt>
+File: ./images/tripease_arch_adminb.png Graphic file (type png)
+<use ./images/tripease_arch_adminb.png>
+Package pdftex.def Info: ./images/tripease_arch_adminb.png  used on input line 
+1308.
+(pdftex.def)             Requested size: 386.96027pt x 230.02872pt.
+ [53] [54 <./images/tripease_arch_adminb.png>]
+<./images/admin_auth_portal.png, id=623, 1445.4pt x 813.0375pt>
 File: ./images/admin_auth_portal.png Graphic file (type png)
 <use ./images/admin_auth_portal.png>
-Package pdftex.def Info: ./images/admin_auth_portal.png  used on input line 128
-3.
-(pdftex.def)             Requested size: 318.66948pt x 319.8608pt.
-[52 <./images/admin_auth_portal.png>]
-<./images/admin_providers_page.png, id=610, 1.00375pt x 1.00375pt>
+Package pdftex.def Info: ./images/admin_auth_portal.png  used on input line 133
+6.
+(pdftex.def)             Requested size: 318.66948pt x 179.25339pt.
+<./images/admin_providers_page.png, id=624, 1445.4pt x 813.0375pt>
 File: ./images/admin_providers_page.png Graphic file (type png)
 <use ./images/admin_providers_page.png>
 Package pdftex.def Info: ./images/admin_providers_page.png  used on input line 
-1304.
-(pdftex.def)             Requested size: 409.71692pt x 411.2486pt.
- [53]
-<./images/admin_bookings_monitor.png, id=615, 1.00375pt x 1.00375pt>
+1357.
+(pdftex.def)             Requested size: 409.71692pt x 230.46509pt.
+ [55 <./images/admin_auth_portal.png>]
+<./images/admin_bookings_monitor.png, id=630, 1445.4pt x 813.0375pt>
 File: ./images/admin_bookings_monitor.png Graphic file (type png)
 <use ./images/admin_bookings_monitor.png>
 Package pdftex.def Info: ./images/admin_bookings_monitor.png  used on input lin
-e 1318.
-(pdftex.def)             Requested size: 409.71692pt x 411.2486pt.
- [54 <./images/admin_providers_page.png>]
-<./images/admin_published_sites.png, id=622, 1.00375pt x 1.00375pt>
+e 1371.
+(pdftex.def)             Requested size: 409.71692pt x 230.46509pt.
+ [56 <./images/admin_providers_page.png>]
+<./images/admin_published_sites.png, id=636, 1445.4pt x 813.0375pt>
 File: ./images/admin_published_sites.png Graphic file (type png)
 <use ./images/admin_published_sites.png>
 Package pdftex.def Info: ./images/admin_published_sites.png  used on input line
- 1330.
-(pdftex.def)             Requested size: 409.71692pt x 411.2486pt.
- [55 <./images/admin_bookings_monitor.png>] [56 <./images/admin_published_sites
-.png>] [57]
-<./images/sprint6_usecase.png, id=638, 1.00375pt x 1.00375pt>
+ 1383.
+(pdftex.def)             Requested size: 409.71692pt x 230.46509pt.
+ [57 <./images/admin_bookings_monitor.png> <./images/admin_published_sites.png>
+] [58]
+<./images/sprint6_usecase.png, id=647, 510.40688pt x 572.89032pt>
 File: ./images/sprint6_usecase.png Graphic file (type png)
 <use ./images/sprint6_usecase.png>
-Package pdftex.def Info: ./images/sprint6_usecase.png  used on input line 1393.
+Package pdftex.def Info: ./images/sprint6_usecase.png  used on input line 1446.
 
-(pdftex.def)             Requested size: 455.24411pt x 456.94598pt.
- [58 <./images/sprint6_usecase.png>] [59] (main_3.aux)
+(pdftex.def)             Requested size: 386.96027pt x 434.35217pt.
+ [59] [60 <./images/sprint6_usecase.png>] (main_3.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2025-12-24>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 25219 strings out of 467872
- 474744 string characters out of 5418392
+ 25225 strings out of 467872
+ 474932 string characters out of 5418392
  872111 words of memory out of 5000000
- 53452 multiletter control sequences out of 15000+600000
- 693353 words of font info for 75 fonts, out of 8000000 for 9000
+ 53456 multiletter control sequences out of 15000+600000
+ 692612 words of font info for 73 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 99i,13n,108p,902b,728s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 99i,13n,108p,890b,728s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/azeez/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx10.pf
 b><C:/Users/azeez/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx12.pf
 b><C:/Users/azeez/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbxi10.p
@@ -1194,9 +1231,9 @@ b><C:/Users/azeez/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmsy10.pf
 b><C:/Users/azeez/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmtt10.pf
 b><C:/Users/azeez/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmtt12.pf
 b>
-Output written on main_3.pdf (60 pages, 9393937 bytes).
+Output written on main_3.pdf (61 pages, 10613942 bytes).
 PDF statistics:
- 1113 PDF objects out of 1200 (max. 8388607)
- 225 named destinations out of 1000 (max. 500000)
+ 1119 PDF objects out of 1200 (max. 8388607)
+ 226 named destinations out of 1000 (max. 500000)
  1125 words of extra memory for PDF output out of 10000 (max. 10000000)
 

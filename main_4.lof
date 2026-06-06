@@ -1,32 +1,32 @@
 \babel@toc {english}{}\relax 
-\contentsline {figure}{\numberline {1}{\ignorespaces Tabaani Co â€” Company Logo}}{7}{figure.1}%
-\contentsline {figure}{\numberline {2}{\ignorespaces Wix â€” Generic Website Builder Interface}}{8}{figure.2}%
-\contentsline {figure}{\numberline {3}{\ignorespaces Octasoft â€” Custom Software Agency}}{9}{figure.3}%
-\contentsline {figure}{\numberline {4}{\ignorespaces Scrum Process Diagram}}{10}{figure.4}%
-\contentsline {figure}{\numberline {5}{\ignorespaces Global Use Case Diagram}}{16}{figure.5}%
-\contentsline {figure}{\numberline {6}{\ignorespaces Global Class Diagram}}{17}{figure.6}%
-\contentsline {figure}{\numberline {7}{\ignorespaces Global Platform Architecture}}{20}{figure.7}%
-\contentsline {figure}{\numberline {8}{\ignorespaces Provider Login and Registration Interface}}{23}{figure.8}%
-\contentsline {figure}{\numberline {9}{\ignorespaces Customer Authentication Interface via Firebase}}{23}{figure.9}%
-\contentsline {figure}{\numberline {10}{\ignorespaces Master Administrator Login Portal}}{24}{figure.10}%
-\contentsline {figure}{\numberline {11}{\ignorespaces Role-Based Access Control and Data Isolation}}{24}{figure.11}%
-\contentsline {figure}{\numberline {12}{\ignorespaces Onboarding Wizard Interface}}{28}{figure.12}%
-\contentsline {figure}{\numberline {13}{\ignorespaces AI Agents Content Generation Pipeline}}{29}{figure.13}%
-\contentsline {figure}{\numberline {14}{\ignorespaces Provider Dashboard â€” Main Interface}}{32}{figure.14}%
-\contentsline {figure}{\numberline {15}{\ignorespaces Website Customizer â€” Live Theme Editor}}{33}{figure.15}%
-\contentsline {figure}{\numberline {16}{\ignorespaces CMS Interface â€” Blog Post Editor}}{34}{figure.16}%
-\contentsline {figure}{\numberline {17}{\ignorespaces Sprint 3 â€” Dashboard \& CMS Use Case Diagram}}{35}{figure.17}%
-\contentsline {figure}{\numberline {18}{\ignorespaces Booking Manager â€” Reservation Dashboard}}{38}{figure.18}%
-\contentsline {figure}{\numberline {19}{\ignorespaces Booking Manager â€” Revenue Analytics Panel}}{39}{figure.19}%
-\contentsline {figure}{\numberline {20}{\ignorespaces Customer Portal â€” Booking History Interface}}{40}{figure.20}%
-\contentsline {figure}{\numberline {21}{\ignorespaces CRM Agent â€” Automated Communication Sequence Diagram}}{41}{figure.21}%
-\contentsline {figure}{\numberline {22}{\ignorespaces Sprint 4 â€” Booking \& CRM Use Case Diagram}}{42}{figure.22}%
-\contentsline {figure}{\numberline {23}{\ignorespaces Publish Modal â€” Subdomain Selection Interface}}{45}{figure.23}%
-\contentsline {figure}{\numberline {24}{\ignorespaces Multi-Tenant Deployment Architecture}}{47}{figure.24}%
-\contentsline {figure}{\numberline {25}{\ignorespaces Sprint 5 â€” Publishing \& Subdomain Routing Use Case Diagram}}{48}{figure.25}%
-\contentsline {figure}{\numberline {26}{\ignorespaces Tripease Platform Architecture â€” Master Admin Console Positioning}}{51}{figure.26}%
-\contentsline {figure}{\numberline {27}{\ignorespaces Master Admin Console â€” Authentication Portal}}{52}{figure.27}%
-\contentsline {figure}{\numberline {28}{\ignorespaces Admin Console â€” Provider Management Interface}}{54}{figure.28}%
-\contentsline {figure}{\numberline {29}{\ignorespaces Admin Console â€” Global Booking Monitor}}{55}{figure.29}%
-\contentsline {figure}{\numberline {30}{\ignorespaces Admin Console â€” Live Published Sites Directory}}{56}{figure.30}%
-\contentsline {figure}{\numberline {31}{\ignorespaces Sprint 6 â€” Master Admin Console Use Case Diagram}}{58}{figure.31}%
+\contentsline {figure}{\numberline {1}{\ignorespaces Tabaani Co --- Company Logo}}{10}{figure.1}%
+\contentsline {figure}{\numberline {2}{\ignorespaces Wix --- Generic Website Builder Interface}}{11}{figure.2}%
+\contentsline {figure}{\numberline {3}{\ignorespaces Octasoft --- Custom Software Agency}}{12}{figure.3}%
+\contentsline {figure}{\numberline {4}{\ignorespaces Scrum Process Diagram}}{13}{figure.4}%
+\contentsline {figure}{\numberline {5}{\ignorespaces Global Use Case Diagram}}{19}{figure.5}%
+\contentsline {figure}{\numberline {6}{\ignorespaces Global Class Diagram}}{20}{figure.6}%
+\contentsline {figure}{\numberline {7}{\ignorespaces Global Platform Architecture}}{23}{figure.7}%
+\contentsline {figure}{\numberline {8}{\ignorespaces Provider Login and Registration Interface}}{26}{figure.8}%
+\contentsline {figure}{\numberline {9}{\ignorespaces Customer Authentication Interface via Firebase}}{26}{figure.9}%
+\contentsline {figure}{\numberline {10}{\ignorespaces Master Administrator Login Portal}}{27}{figure.10}%
+\contentsline {figure}{\numberline {11}{\ignorespaces Role-Based Access Control and Data Isolation}}{27}{figure.11}%
+\contentsline {figure}{\numberline {12}{\ignorespaces Onboarding Wizard Interface}}{31}{figure.12}%
+\contentsline {figure}{\numberline {13}{\ignorespaces AI Agents Content Generation Pipeline}}{32}{figure.13}%
+\contentsline {figure}{\numberline {14}{\ignorespaces Provider Dashboard --- Main Interface}}{35}{figure.14}%
+\contentsline {figure}{\numberline {15}{\ignorespaces Website Customizer --- Live Theme Editor}}{36}{figure.15}%
+\contentsline {figure}{\numberline {16}{\ignorespaces CMS Interface --- Blog Post Editor}}{37}{figure.16}%
+\contentsline {figure}{\numberline {17}{\ignorespaces Sprint 3 --- Dashboard \& CMS Use Case Diagram}}{38}{figure.17}%
+\contentsline {figure}{\numberline {18}{\ignorespaces Booking Manager --- Reservation Dashboard}}{41}{figure.18}%
+\contentsline {figure}{\numberline {19}{\ignorespaces Booking Manager --- Revenue Analytics Panel}}{42}{figure.19}%
+\contentsline {figure}{\numberline {20}{\ignorespaces Customer Portal --- Booking History Interface}}{43}{figure.20}%
+\contentsline {figure}{\numberline {21}{\ignorespaces CRM Agent --- Automated Communication Sequence Diagram}}{44}{figure.21}%
+\contentsline {figure}{\numberline {22}{\ignorespaces Sprint 4 --- Booking \& CRM Use Case Diagram}}{45}{figure.22}%
+\contentsline {figure}{\numberline {23}{\ignorespaces Publish Modal --- Subdomain Selection Interface}}{48}{figure.23}%
+\contentsline {figure}{\numberline {24}{\ignorespaces Multi-Tenant Deployment Architecture}}{50}{figure.24}%
+\contentsline {figure}{\numberline {25}{\ignorespaces Sprint 5 --- Publishing \& Subdomain Routing Use Case Diagram}}{51}{figure.25}%
+\contentsline {figure}{\numberline {26}{\ignorespaces Tripease Platform Architecture --- Master Admin Console Positioning}}{54}{figure.26}%
+\contentsline {figure}{\numberline {27}{\ignorespaces Master Admin Console --- Authentication Portal}}{55}{figure.27}%
+\contentsline {figure}{\numberline {28}{\ignorespaces Admin Console --- Provider Management Interface}}{56}{figure.28}%
+\contentsline {figure}{\numberline {29}{\ignorespaces Admin Console --- Global Booking Monitor}}{57}{figure.29}%
+\contentsline {figure}{\numberline {30}{\ignorespaces Admin Console --- Live Published Sites Directory}}{57}{figure.30}%
+\contentsline {figure}{\numberline {31}{\ignorespaces Sprint 6 --- Master Admin Console Use Case Diagram}}{60}{figure.31}%

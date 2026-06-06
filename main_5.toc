@@ -1,0 +1,126 @@
+\babel@toc {english}{}\relax 
+\contentsline {section}{\numberline {1}General Context}{10}{section.1}%
+\contentsline {subsection}{Introduction}{10}{section*.1}%
+\contentsline {subsection}{\numberline {1.1}Context and Motivations}{10}{subsection.1.1}%
+\contentsline {subsubsection}{\numberline {1.1.1}Presentation of the Host Organization}{10}{subsubsection.1.1.1}%
+\contentsline {subsubsection}{\numberline {1.1.2}Project Presentation}{10}{subsubsection.1.1.2}%
+\contentsline {subsection}{\numberline {1.2}Study of Existing Solutions}{11}{subsection.1.2}%
+\contentsline {subsubsection}{\numberline {1.2.1}Review of Existing Solutions}{11}{subsubsection.1.2.1}%
+\contentsline {paragraph}{Wix --- Generic Website Builder}{11}{subsubsection.1.2.1}%
+\contentsline {paragraph}{Traditional Custom Software Agencies}{11}{figure.2}%
+\contentsline {subsubsection}{\numberline {1.2.2}Criticisms of Existing Solutions}{11}{subsubsection.1.2.2}%
+\contentsline {subsection}{\numberline {1.3}Proposed Solution}{12}{subsection.1.3}%
+\contentsline {subsection}{\numberline {1.4}Adopted Methodology}{12}{subsection.1.4}%
+\contentsline {subsubsection}{\numberline {1.4.1}Methodologies Overview}{12}{subsubsection.1.4.1}%
+\contentsline {subsubsection}{\numberline {1.4.2}Chosen Approach: Scrum}{12}{subsubsection.1.4.2}%
+\contentsline {subsection}{Conclusion}{13}{section*.2}%
+\contentsline {section}{\numberline {2}Requirements Analysis \& Sprint Planning}{15}{section.2}%
+\contentsline {subsection}{Introduction}{15}{section*.3}%
+\contentsline {subsection}{\numberline {2.1}Identifying Requirements}{15}{subsection.2.1}%
+\contentsline {subsubsection}{\numberline {2.1.1}Identifying Actors}{15}{subsubsection.2.1.1}%
+\contentsline {subsubsection}{\numberline {2.1.2}Functional Requirements}{15}{subsubsection.2.1.2}%
+\contentsline {paragraph}{Guest}{15}{subsubsection.2.1.2}%
+\contentsline {paragraph}{Provider (Travel Agency)}{16}{subsubsection.2.1.2}%
+\contentsline {paragraph}{Customer}{16}{subsubsection.2.1.2}%
+\contentsline {paragraph}{Master Administrator}{16}{subsubsection.2.1.2}%
+\contentsline {subsubsection}{\numberline {2.1.3}Non-Functional Requirements}{17}{subsubsection.2.1.3}%
+\contentsline {subsection}{\numberline {2.2}Managing the Project with Scrum}{17}{subsection.2.2}%
+\contentsline {subsubsection}{\numberline {2.2.1}Team Organization}{17}{subsubsection.2.2.1}%
+\contentsline {subsubsection}{\numberline {2.2.2}Product Backlog}{17}{subsubsection.2.2.2}%
+\contentsline {subsubsection}{\numberline {2.2.3}Global Use Case Diagram}{19}{subsubsection.2.2.3}%
+\contentsline {subsubsection}{\numberline {2.2.4}Global Class Diagram}{20}{subsubsection.2.2.4}%
+\contentsline {subsubsection}{\numberline {2.2.5}Sprint Planning}{20}{subsubsection.2.2.5}%
+\contentsline {subsection}{\numberline {2.3}Work Environment}{20}{subsection.2.3}%
+\contentsline {subsubsection}{\numberline {2.3.1}Development Environment}{21}{subsubsection.2.3.1}%
+\contentsline {subsubsection}{\numberline {2.3.2}Software Environment}{22}{subsubsection.2.3.2}%
+\contentsline {subsection}{\numberline {2.4}Architecture}{22}{subsection.2.4}%
+\contentsline {subsubsection}{\numberline {2.4.1}Global Platform Architecture}{22}{subsubsection.2.4.1}%
+\contentsline {subsection}{Conclusion}{23}{section*.4}%
+\contentsline {section}{\numberline {3}Sprint 1 : Authentication \& Role Management}{25}{section.3}%
+\contentsline {subsection}{Introduction}{25}{section*.5}%
+\contentsline {subsection}{\numberline {3.1}Objective}{25}{subsection.3.1}%
+\contentsline {subsection}{\numberline {3.2}Authentication Architecture Overview}{25}{subsection.3.2}%
+\contentsline {subsubsection}{\numberline {3.2.1}Triple-Identity System}{25}{subsubsection.3.2.1}%
+\contentsline {subsubsection}{\numberline {3.2.2}Technologies Used}{26}{subsubsection.3.2.2}%
+\contentsline {subsection}{\numberline {3.3}Implementation Details}{26}{subsection.3.3}%
+\contentsline {subsubsection}{\numberline {3.3.1}Provider Authentication (Builder Auth)}{26}{subsubsection.3.3.1}%
+\contentsline {subsubsection}{\numberline {3.3.2}Customer Authentication (Public Sites)}{26}{subsubsection.3.3.2}%
+\contentsline {subsubsection}{\numberline {3.3.3}Master Administrator Authentication}{27}{subsubsection.3.3.3}%
+\contentsline {subsection}{\numberline {3.4}Security and Role-Based Access Control (RBAC)}{27}{subsection.3.4}%
+\contentsline {subsection}{Conclusion}{28}{section*.6}%
+\contentsline {section}{\numberline {4}Sprint 2 : Onboarding \& AI Website Generation}{30}{section.4}%
+\contentsline {subsection}{Introduction}{30}{section*.7}%
+\contentsline {subsection}{\numberline {4.1}Objective}{30}{subsection.4.1}%
+\contentsline {subsection}{\numberline {4.2}Onboarding Workflow Architecture}{30}{subsection.4.2}%
+\contentsline {subsubsection}{\numberline {4.2.1}Multi-Step Wizard Process}{30}{subsubsection.4.2.1}%
+\contentsline {subsubsection}{\numberline {4.2.2}State Management \& Database Integration}{31}{subsubsection.4.2.2}%
+\contentsline {subsection}{\numberline {4.3}AI Website Generation Engine}{31}{subsection.4.3}%
+\contentsline {subsubsection}{\numberline {4.3.1}AI Super Agents Team}{31}{subsubsection.4.3.1}%
+\contentsline {subsubsection}{\numberline {4.3.2}Zero-Latency Preview Engine}{32}{subsubsection.4.3.2}%
+\contentsline {subsection}{\numberline {4.4}Implementation Details \& User Interface}{32}{subsection.4.4}%
+\contentsline {subsection}{Conclusion}{32}{section*.8}%
+\contentsline {section}{\numberline {5}Sprint 3 : Dashboard \& CMS Development}{34}{section.5}%
+\contentsline {subsection}{Introduction}{34}{section*.9}%
+\contentsline {subsection}{\numberline {5.1}Objective}{34}{subsection.5.1}%
+\contentsline {subsection}{\numberline {5.2}Dashboard Architecture}{34}{subsection.5.2}%
+\contentsline {subsubsection}{\numberline {5.2.1}Module Organization}{34}{subsubsection.5.2.1}%
+\contentsline {subsubsection}{\numberline {5.2.2}Performance Strategy: Dynamic Module Loading}{35}{subsubsection.5.2.2}%
+\contentsline {subsection}{\numberline {5.3}Website Customizer}{35}{subsection.5.3}%
+\contentsline {subsubsection}{\numberline {5.3.1}Live Theme Editor}{35}{subsubsection.5.3.1}%
+\contentsline {subsubsection}{\numberline {5.3.2}Asset Management}{35}{subsubsection.5.3.2}%
+\contentsline {subsection}{\numberline {5.4}Content Management System (CMS)}{36}{subsection.5.4}%
+\contentsline {subsubsection}{\numberline {5.4.1}CMS Database Schema}{36}{subsubsection.5.4.1}%
+\contentsline {subsubsection}{\numberline {5.4.2}Content Publishing Flow}{37}{subsubsection.5.4.2}%
+\contentsline {subsubsection}{\numberline {5.4.3}Template-Aware CMS}{37}{subsubsection.5.4.3}%
+\contentsline {subsection}{\numberline {5.5}Listing Manager}{37}{subsection.5.5}%
+\contentsline {subsection}{\numberline {5.6}Sprint 3 Use Case Diagram}{38}{subsection.5.6}%
+\contentsline {subsection}{Conclusion}{38}{section*.10}%
+\contentsline {section}{\numberline {6}Sprint 4 : Booking Manager \& CRM Integration}{40}{section.6}%
+\contentsline {subsection}{Introduction}{40}{section*.11}%
+\contentsline {subsection}{\numberline {6.1}Objective}{40}{subsection.6.1}%
+\contentsline {subsection}{\numberline {6.2}Booking System Architecture}{40}{subsection.6.2}%
+\contentsline {subsubsection}{\numberline {6.2.1}Database Schema}{40}{subsubsection.6.2.1}%
+\contentsline {subsubsection}{\numberline {6.2.2}Booking Lifecycle}{41}{subsubsection.6.2.2}%
+\contentsline {subsection}{\numberline {6.3}BookingManager Component}{41}{subsection.6.3}%
+\contentsline {subsubsection}{\numberline {6.3.1}Revenue Analytics}{42}{subsubsection.6.3.1}%
+\contentsline {subsection}{\numberline {6.4}Customer Authentication on Published Sites}{42}{subsection.6.4}%
+\contentsline {subsubsection}{\numberline {6.4.1}Firebase Auth Integration}{42}{subsubsection.6.4.1}%
+\contentsline {subsubsection}{\numberline {6.4.2}Customer Profile Management}{42}{subsubsection.6.4.2}%
+\contentsline {subsection}{\numberline {6.5}CRM Agent}{43}{subsection.6.5}%
+\contentsline {subsubsection}{\numberline {6.5.1}Automated Customer Follow-Up}{43}{subsubsection.6.5.1}%
+\contentsline {subsubsection}{\numberline {6.5.2}Sequence Diagram: CRM Agent Workflow}{44}{subsubsection.6.5.2}%
+\contentsline {subsection}{\numberline {6.6}Sprint 4 Use Case Diagram}{45}{subsection.6.6}%
+\contentsline {subsection}{Conclusion}{45}{section*.12}%
+\contentsline {section}{\numberline {7}Sprint 5 : Publishing Pipeline \& Subdomain Routing}{47}{section.7}%
+\contentsline {subsection}{Introduction}{47}{section*.13}%
+\contentsline {subsection}{\numberline {7.1}Objective}{47}{subsection.7.1}%
+\contentsline {subsection}{\numberline {7.2}Publishing Workflow}{47}{subsection.7.2}%
+\contentsline {subsubsection}{\numberline {7.2.1}Step-by-Step Process}{47}{subsubsection.7.2.1}%
+\contentsline {subsubsection}{\numberline {7.2.2}Error Handling Strategy}{48}{subsubsection.7.2.2}%
+\contentsline {subsection}{\numberline {7.3}Subdomain Routing System}{48}{subsection.7.3}%
+\contentsline {subsubsection}{\numberline {7.3.1}Dual-Mode Routing Architecture}{48}{subsubsection.7.3.1}%
+\contentsline {subsubsection}{\numberline {7.3.2}Real-Time Dashboard-to-Live Site Synchronization}{49}{subsubsection.7.3.2}%
+\contentsline {subsection}{\numberline {7.4}Multi-Tenant Deployment Architecture}{49}{subsection.7.4}%
+\contentsline {subsubsection}{\numberline {7.4.1}Infrastructure Overview}{49}{subsubsection.7.4.1}%
+\contentsline {subsubsection}{\numberline {7.4.2}Data Consistency Guarantees}{51}{subsubsection.7.4.2}%
+\contentsline {subsection}{\numberline {7.5}Sprint 5 Use Case Diagram}{51}{subsection.7.5}%
+\contentsline {subsection}{Conclusion}{51}{section*.14}%
+\contentsline {section}{\numberline {8}Sprint 6 : Master Admin Console \& Monitoring}{53}{section.8}%
+\contentsline {subsection}{Introduction}{53}{section*.15}%
+\contentsline {subsection}{\numberline {8.1}Objective}{53}{subsection.8.1}%
+\contentsline {subsection}{\numberline {8.2}Admin Console Architecture}{53}{subsection.8.2}%
+\contentsline {subsubsection}{\numberline {8.2.1}Isolation by Design}{53}{subsubsection.8.2.1}%
+\contentsline {subsubsection}{\numberline {8.2.2}Module Organization}{54}{subsubsection.8.2.2}%
+\contentsline {subsection}{\numberline {8.3}Implementation Details}{54}{subsection.8.3}%
+\contentsline {subsubsection}{\numberline {8.3.1}Admin Authentication Portal}{54}{subsubsection.8.3.1}%
+\contentsline {subsubsection}{\numberline {8.3.2}Provider Management Module}{55}{subsubsection.8.3.2}%
+\contentsline {subsubsection}{\numberline {8.3.3}Global Booking Monitor}{56}{subsubsection.8.3.3}%
+\contentsline {subsubsection}{\numberline {8.3.4}Live Published Sites Directory}{57}{subsubsection.8.3.4}%
+\contentsline {subsection}{\numberline {8.4}Security \& Role-Based Access Control}{58}{subsection.8.4}%
+\contentsline {subsubsection}{\numberline {8.4.1}Server-Side Role Enforcement}{58}{subsubsection.8.4.1}%
+\contentsline {subsubsection}{\numberline {8.4.2}Audit Logging}{58}{subsubsection.8.4.2}%
+\contentsline {subsection}{\numberline {8.5}Platform Monitoring \& Observability}{58}{subsection.8.5}%
+\contentsline {subsubsection}{\numberline {8.5.1}Key Performance Indicators}{58}{subsubsection.8.5.1}%
+\contentsline {subsubsection}{\numberline {8.5.2}Error Tracking \& Alerting}{59}{subsubsection.8.5.2}%
+\contentsline {subsection}{\numberline {8.6}Sprint 6 Use Case Diagram}{59}{subsection.8.6}%
+\contentsline {subsection}{Conclusion}{60}{section*.16}%
